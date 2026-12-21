@@ -8,5 +8,6 @@ Live site: https://shakinakushairi-code.github.io/ilm-notes/ (folder within the 
 - `index.html`: landing page, one card per class
 - `notes/<slug>/index.html`: notes to read online
 - `notes/<slug>/*.pdf`: downloadable PDF (SK watermark)
+- `references/index.html`: References page (sources used to check the notes), linked from the landing page's menu and footer
 
 To add a class: create `notes/<slug>/` with `index.html` + PDF, then add a card to `index.html` (newest first).
