@@ -79,7 +79,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .bar .st b{color:var(--accent)}
 .bar button{font:700 13px Mulish,sans-serif;border:1.5px solid var(--ink);background:var(--ink);color:#F3ECDF;padding:7px 14px;border-radius:999px;cursor:pointer}
 .bar .reset{background:transparent;border-color:var(--line);color:var(--muted);font-size:12px;padding:6px 12px}
-.trk{height:8px;border-radius:99px;background:var(--line);margin-top:8px;overflow:hidden}
+.trk{height:10px;border-radius:99px;background:var(--line);margin-top:8px;overflow:hidden}
 .trk i{display:block;height:100%;width:0;background:#3F6B45;transition:width .3s}
 .hint{font:italic 13px/1.4 Mulish,sans-serif;color:var(--muted);margin:2px 0 6px}
 .z{background:var(--card);border-right:4px solid var(--gold);border-radius:4px;padding:10px 14px 12px;margin:10px 0;break-inside:avoid;transition:opacity .2s;scroll-margin-top:140px}
@@ -148,6 +148,13 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .tip{font:400 13.5px/1.45 Mulish,sans-serif;background:#FAF6EE;border-left:3px solid var(--gold);padding:6px 10px;margin:8px 0 0;border-radius:3px}
 .tip b{color:var(--accent)}
 .cont{margin:0 0 14px}
+.prg{display:flex;align-items:center;gap:16px;background:var(--card);border-radius:12px;padding:14px 16px;margin-top:10px}
+.ring{--p:0;flex:none;width:92px;height:92px;border-radius:50%;background:conic-gradient(#3F6B45 calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;transition:background .4s}
+.ring span{width:72px;height:72px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:800 15px Mulish,sans-serif;color:#3F6B45}
+.ring b{font:800 28px/1 Mulish,sans-serif}
+.pt .pl{font:800 17px Mulish,sans-serif;color:var(--ink)}.pt .ps{font:700 13.5px Mulish,sans-serif;color:var(--muted);margin-top:2px}.pt .pm{font:italic 600 13.5px/1.4 Mulish,sans-serif;color:var(--accent);margin-top:6px}
+.bar .bp{font:800 18px Mulish,sans-serif;color:#3F6B45;margin-right:4px}
+.prg.pop .ring{animation:pop .5s}@keyframes pop{50%{transform:scale(1.08)}}
 .cb{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;border:0;border-radius:12px;background:#3F6B45;color:#fff;padding:14px 18px;cursor:pointer;min-height:64px}
 .cb .cl{font:800 17px Mulish,sans-serif}.cb .cs{font:600 14px Mulish,sans-serif;opacity:.9}
 .cb.kh{background:var(--gold)}
@@ -194,6 +201,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <section class="tab" id="t-juz">
 
 <div class="cont"><button type="button" id="cb" class="cb"><span class="cl" id="cl">Start reading</span><span class="cs" id="cs">Juz 1 · page 1</span></button>
+<div class="prg" id="prg"><div class="ring" id="ring"><span><b id="pp">0</b>%</span></div><div class="pt"><div class="pl">of the Quran read</div><div class="ps" id="ps">0 of 604 pages · 0 of 30 juz</div><div class="pm" id="pm">Every page counts. Bismillah.</div></div></div>
 <p class="dy" id="dy"></p></div>
 
 <details class="intro" id="intro" open><summary>How this page works</summary>
@@ -218,7 +226,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <p class="tip"><b>Tip:</b> your ticks are saved only on this phone, in this browser. Open the page in the same browser each day (Chrome or Safari, not inside Instagram), and not in a private tab, so your progress stays.</p></div>
 
 <div class="bar">
-  <div class="row"><span class="st" id="st">Juz <b>0</b> of 30 done</span><button type="button" id="go">Continue</button><button type="button" class="reset" id="rs">Reset</button></div>
+  <div class="row"><span class="st"><b class="bp" id="bp">0%</b> <span id="st">Juz <b>0</b> of 30 done</span></span><button type="button" id="go">Continue</button><button type="button" class="reset" id="rs">Reset</button></div>
   <form class="gf" id="gf" novalidate><label for="gp">Go to page</label><input id="gp" type="number" inputmode="numeric" min="1" max="604" placeholder="1–604"><button type="submit">Go</button><span id="gm" class="gm"></span></form>
   <div class="trk"><i id="tk"></i></div>
 </div>
@@ -549,7 +557,7 @@ function paint(){
   z.querySelectorAll('.sb').forEach(function(b){var k=+b.dataset.k,on=k<=c;b.classList.toggle('on',on);b.textContent=on?'✓ '+SIT[k-1]+' sitting done'+(k<5?' · Next ›':''):'Done reading for '+SIT[k-1]+' · tick it'});if(c>=5)done++;});
  document.getElementById('st').innerHTML='Juz <b>'+done+'</b> of 30 done';
  var sum=0,nx2=next();zs.forEach(function(z,i){sum+=Math.min(st[i]||0,5)});var pct=Math.round(sum/150*100);
- document.getElementById('tk').style.width=pct+'%';document.getElementById('pc').textContent=pct+'% of the Quran';
+ document.getElementById('tk').style.width=pct+'%';document.getElementById('pc').textContent=pct+'% of the Quran';prog(pct,done);
  document.querySelectorAll('#cal button').forEach(function(b,i){var c=Math.min(st[i]||0,5);b.style.setProperty('--f',(c/5*100)+'%');b.classList.toggle('full',c>=5);b.classList.toggle('nx2',i===nx2);b.textContent=c>=5?'✓':(i+1)});
  document.getElementById('dn').hidden=done<30;
  cont(done,sum);}
@@ -557,6 +565,11 @@ var SP=[1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,38
 function sday(){var v=null;try{v=localStorage.getItem(DK)}catch(e){}if(!v)return null;var a=v.split('-');var s0=new Date(+a[0],a[1]-1,+a[2]),n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());return Math.round((t-s0)/864e5)+1}
 function readPages(){var r=0;zs.forEach(function(z,i){r+=PC[i]*Math.min(st[i]||0,5)/5});return r}
 function target(){var i;if(last&&(st[last.i]||0)<5)return {i:last.i,p:last.p};i=next();if(i<0)return null;return {i:i,p:null}}
+var lastPct=null;function prog(pct,done){var pg=Math.round(readPages());document.getElementById('pp').textContent=pct;document.getElementById('bp').textContent=pct+'%';document.getElementById('ring').style.setProperty('--p',pct);
+ document.getElementById('ps').textContent=pg+' of 604 pages · '+done+' of 30 juz';
+ var m=pct>=100?'Khatam! Alhamdulillah, may Allah accept it.':pct>=75?'Three quarters done. The last stretch is the best of Ramadan.':pct>=50?'Halfway through the Quran. Alhamdulillah!':pct>=25?'A quarter of the Quran done. Keep going.':pct>0?'A good start. Small and steady.':'Every page counts. Bismillah.';document.getElementById('pm').textContent=m;
+ var mk=[25,50,75,100];if(lastPct!==null)for(var q=0;q<mk.length;q++)if(lastPct<mk[q]&&pct>=mk[q]){var e=document.getElementById('prg');e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop');}
+ lastPct=pct}
 function cont(done,sum){
  var cb=document.getElementById('cb'),cl=document.getElementById('cl'),cs=document.getElementById('cs'),dy=document.getElementById('dy'),t=target();
  cb.classList.toggle('kh',!t);
