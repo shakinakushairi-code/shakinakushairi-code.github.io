@@ -96,6 +96,26 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
  .sw .tm{display:inline!important}.sw .te{display:block!important;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
  .ar.sw .te::before{content:"Petang: ";font:800 7.5pt Mulish;letter-spacing:.12em;color:var(--muted);direction:ltr}
  .tr.sw .te::before{content:"Petang: ";font:800 7.5pt Mulish;font-style:normal;letter-spacing:.12em;color:var(--muted)}}
+
+.bt{flex:none;display:flex;gap:6px;align-items:center}
+.pl{font:800 13px Mulish,sans-serif;min-width:40px;height:34px;padding:0 12px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#F3ECDF;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pl.on{background:var(--accent);border-color:var(--accent)}
+.pl[disabled]{background:transparent;color:var(--muted);border-color:var(--line);cursor:default;font-weight:600;font-style:italic;font-size:11.5px}
+.z.playing{outline:2px solid var(--accent);outline-offset:2px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;padding:0 10px calc(10px + env(safe-area-inset-bottom));transform:translateY(120%);transition:transform .25s;pointer-events:none}
+.dock.open{transform:none;pointer-events:auto}
+.dk{width:100%;max-width:760px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;background:#1E2A23;color:#F3ECDF;border-radius:10px;padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.dkv{flex:none;width:356px;height:200px;border-radius:6px;overflow:hidden;background:#000}
+.dkv iframe,.dkv>div{width:100%;height:100%;display:block;border:0}
+.dkv.q{display:none}
+.dki{flex:1 1 160px;font:600 13px/1.35 Mulish,sans-serif}
+.dki b{display:block;font:600 15px/1.25 Fraunces,serif;color:#fff}
+.dki span{color:#C9BFA9;font-size:12px}
+.dkx{flex:none;font:700 13px Mulish,sans-serif;border:1.5px solid #F3ECDF;background:transparent;color:#F3ECDF;border-radius:999px;padding:8px 14px;cursor:pointer}
+html.docked body{padding-bottom:250px}html.docked.dq body{padding-bottom:110px}
+@media screen and (max-width:640px){.dkv{width:100%;height:auto;aspect-ratio:16/9;min-height:200px}html.docked body{padding-bottom:300px}html.docked.dq body{padding-bottom:110px}.dki b{font-size:14px}}
+@media print{.pl,.dock{display:none!important}}
+@media (prefers-reduced-motion:reduce){.dock{transition:none}}
 </style></head><body class="m">
 <div class="wm">SK</div>
 <nav class="topbar"><a href="../../">← All notes</a><a class="dl" href="Zikir-Pagi-Petang.pdf" download>Download PDF</a></nav>
@@ -123,19 +143,19 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
   <button type="button" data-set="e">☾ Petang</button>
   <button type="button" class="reset" title="Reset counters">Reset</button>
 </div>
-<p class="hint">Tap the counter on each card as you go. Your progress is saved on this phone for today only.</p>
+<p class="hint">Tap ▶ to hear it recited, then tap the counter as you go. Your progress is saved on this phone for today only.</p>
 
 <h2><span class="n">1.</span> From the Quran</h2>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">Ayat al-Kursi</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="q:2:255" data-ae="q:2:255">
+  <div class="zh"><span class="zt">Ayat al-Kursi</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ</p>
   <p class="tr">Al-Baqarah 2:255. Whoever reads it in the morning is protected from the jinn until evening, and whoever reads it in the evening is protected until morning.</p>
   <p class="ref">An-Nasa'i (al-Kubra); al-Hakim · Sahih (al-Albani, Sahih at-Targhib 662)</p>
 </div>
 
-<div class="z" data-n="3">
-  <div class="zh"><span class="zt">3 Qul — Al-Ikhlas, Al-Falaq, An-Nas</span><button class="ct" type="button">0/3</button></div>
+<div class="z" data-n="3" data-am="q:112:1-4,113:1-5,114:1-6" data-ae="q:112:1-4,113:1-5,114:1-6">
+  <div class="zh"><span class="zt">3 Qul — Al-Ikhlas, Al-Falaq, An-Nas</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/3</button></span></div>
   <p class="ar">قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾</p>
   <p class="ar">قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ﴿١﴾ مِن شَرِّ مَا خَلَقَ ﴿٢﴾ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ﴿٣﴾ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ﴿٤﴾ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴿٥﴾</p>
   <p class="ar">قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴿١﴾ مَلِكِ النَّاسِ ﴿٢﴾ إِلَٰهِ النَّاسِ ﴿٣﴾ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ﴿٤﴾ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ﴿٥﴾ مِنَ الْجِنَّةِ وَالنَّاسِ ﴿٦﴾</p>
@@ -146,67 +166,67 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
 
 <h2><span class="n">2.</span> Doa pagi &amp; petang</h2>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">The kingdom belongs to Allah</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="312-366" data-ae="307-362">
+  <div class="zh"><span class="zt">The kingdom belongs to Allah</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar sw" data-m="أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ" data-e="أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ"></p>
   <p class="tr sw" data-m="&quot;Kami berpagi hari dan kerajaan milik Allah, segala puji bagi Allah. Tiada tuhan selain Allah, Yang Esa, tiada sekutu bagi-Nya; milik-Nya kerajaan dan pujian, dan Dia Maha Berkuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kebaikan hari ini dan kebaikan selepasnya, dan aku berlindung dari keburukan hari ini dan keburukan selepasnya. Wahai Tuhanku, aku berlindung dari kemalasan dan keburukan usia tua. Wahai Tuhanku, aku berlindung dari azab neraka dan azab kubur.&quot;" data-e="&quot;Kami berpetang hari dan kerajaan milik Allah, segala puji bagi Allah. Tiada tuhan selain Allah, Yang Esa, tiada sekutu bagi-Nya; milik-Nya kerajaan dan pujian, dan Dia Maha Berkuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kebaikan malam ini dan kebaikan selepasnya, dan aku berlindung dari keburukan malam ini dan keburukan selepasnya. Wahai Tuhanku, aku berlindung dari kemalasan dan keburukan usia tua. Wahai Tuhanku, aku berlindung dari azab neraka dan azab kubur.&quot;"></p>
   <p class="ref">Muslim 2723 (Ibn Mas'ud) · Sahih</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">By You we live, by You we die</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="366-382" data-ae="362-378">
+  <div class="zh"><span class="zt">By You we live, by You we die</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar sw" data-m="اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ" data-e="اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ"></p>
   <p class="tr sw" data-m="&quot;Ya Allah, dengan-Mu kami berpagi dan dengan-Mu kami berpetang, dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu kebangkitan.&quot;" data-e="&quot;Ya Allah, dengan-Mu kami berpetang dan dengan-Mu kami berpagi, dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu tempat kembali.&quot;"></p>
   <p class="ref">Abu Dawud 5068; Tirmidhi 3391 · Sahih (al-Albani)</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">Sayyidul Istighfar</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="382-420" data-ae="378-412">
+  <div class="zh"><span class="zt">Sayyidul Istighfar</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ</p>
   <p class="tr">"Ya Allah, Engkau Tuhanku, tiada tuhan selain Engkau. Engkau menciptakan aku dan aku hamba-Mu. Aku berpegang pada janji-Mu sedaya upayaku. Aku berlindung dari keburukan perbuatanku. Aku mengakui nikmat-Mu kepadaku dan mengakui dosaku, maka ampunilah aku, kerana tiada yang mengampuni dosa selain Engkau."</p>
   <p class="tr">Whoever says it in the day with conviction and dies before evening is among the people of Jannah — and the same for the night.</p>
   <p class="ref">Bukhari 6306 (Shaddad bin Aws) · Sahih</p>
 </div>
 
-<div class="z" data-n="3">
-  <div class="zh"><span class="zt">Health of body, hearing and sight</span><button class="ct" type="button">0/3</button></div>
+<div class="z" data-n="3" data-am="558-663" data-ae="543-643">
+  <div class="zh"><span class="zt">Health of body, hearing and sight</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/3</button></span></div>
   <p class="ar">اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَٰهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَٰهَ إِلَّا أَنْتَ</p>
   <p class="tr">"Ya Allah, sihatkan tubuhku, pendengaranku dan penglihatanku. Tiada tuhan selain Engkau. Ya Allah, aku berlindung dari kekufuran dan kefakiran, dan dari azab kubur. Tiada tuhan selain Engkau."</p>
   <p class="ref">Abu Dawud 5090 (Abu Bakrah) · Hasan isnad (al-Albani)</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">'Afwa &amp; 'afiyah — in my deen, family and wealth</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="675-722" data-ae="643-691">
+  <div class="zh"><span class="zt">'Afwa &amp; 'afiyah — in my deen, family and wealth</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي، وَعَنْ يَمِينِي وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي</p>
   <p class="tr">"Ya Allah, aku memohon kemaafan dan kesejahteraan di dunia dan akhirat. Ya Allah, aku memohon kemaafan dan kesejahteraan dalam agamaku, duniaku, keluargaku dan hartaku. Ya Allah, tutuplah aibku dan tenangkan ketakutanku. Ya Allah, peliharalah aku dari depan, belakang, kanan, kiri dan atasku, dan aku berlindung dengan keagungan-Mu daripada dibinasakan dari bawahku."</p>
   <p class="ref">Abu Dawud 5074; Ibn Majah 3871 (Ibn 'Umar) · Sahih</p>
   <p class="fyi">The Prophet ﷺ never left this one, morning or evening. Notice what's in it: <i>ahli wa mali</i> — our family and our wealth are things we ask Allah to keep safe, not things we keep safe ourselves.</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">Knower of the unseen</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="722-759" data-ae="691-727">
+  <div class="zh"><span class="zt">Knower of the unseen</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَىٰ نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَىٰ مُسْلِمٍ</p>
   <p class="tr">"Ya Allah, Yang Mengetahui yang ghaib dan yang nyata, Pencipta langit dan bumi, Tuhan dan Pemilik segala sesuatu. Aku bersaksi tiada tuhan selain Engkau. Aku berlindung dari keburukan diriku, dari keburukan syaitan dan ajakan syiriknya, dan dari melakukan keburukan terhadap diriku atau menyebabkannya kepada seorang Muslim."</p>
   <p class="tr">Taught to Abu Bakr r.a. for morning, evening and before sleep.</p>
   <p class="ref">Abu Dawud 5067; Tirmidhi 3392 · Sahih</p>
 </div>
 
-<div class="z" data-n="3">
-  <div class="zh"><span class="zt">Bismillah — nothing can harm</span><button class="ct" type="button">0/3</button></div>
+<div class="z" data-n="3" data-am="759-802" data-ae="727-770">
+  <div class="zh"><span class="zt">Bismillah — nothing can harm</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/3</button></span></div>
   <p class="ar">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ</p>
   <p class="tr">"Dengan nama Allah, yang bersama nama-Nya tiada sesuatu pun di bumi dan di langit dapat memberi mudarat, dan Dia Maha Mendengar lagi Maha Mengetahui." — Three times, and nothing will harm him (until evening / until morning).</p>
   <p class="ref">Abu Dawud 5088; Tirmidhi 3388 (Uthman bin 'Affan) · Hasan sahih</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">Ya Hayyu Ya Qayyum</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="843-860" data-ae="809-824">
+  <div class="zh"><span class="zt">Ya Hayyu Ya Qayyum</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَىٰ نَفْسِي طَرْفَةَ عَيْنٍ</p>
   <p class="tr">"Wahai Yang Maha Hidup, wahai Yang Maha Berdiri Sendiri, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku, dan jangan serahkan aku kepada diriku walau sekelip mata." — Taught by the Prophet ﷺ to Fatimah r.a. for morning and evening.</p>
   <p class="ref">An-Nasa'i (al-Kubra); al-Hakim (Anas) · Hasan (al-Albani, Sahih at-Targhib 661)</p>
 </div>
 
-<div class="z" data-n="1">
-  <div class="zh"><span class="zt">Upon the fitrah of Islam</span><button class="ct" type="button">0/1</button></div>
+<div class="z" data-n="1" data-am="936-960" data-ae="902-929">
+  <div class="zh"><span class="zt">Upon the fitrah of Islam</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar sw" data-m="أَصْبَحْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ، وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ، وَعَلَىٰ دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَىٰ مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ" data-e="أَمْسَيْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ، وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ، وَعَلَىٰ دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَىٰ مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ"></p>
   <p class="tr">"Kami berada di atas fitrah Islam, kalimah ikhlas (tauhid), agama Nabi kami Muhammad ﷺ, dan millah bapa kami Ibrahim yang lurus lagi Muslim, dan dia bukan daripada golongan musyrik."</p>
   <p class="ref">Ahmad 15360 · Sahih (al-Albani, Sahih al-Jami' 4674)</p>
@@ -214,37 +234,37 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
 
 <h2><span class="n">3.</span> Zikir with counts</h2>
 
-<div class="z" data-n="100">
-  <div class="zh"><span class="zt">Subhanallahi wa bihamdih</span><button class="ct" type="button">0/100</button></div>
+<div class="z" data-n="100" data-am="960-966" data-ae="929-933">
+  <div class="zh"><span class="zt">Subhanallahi wa bihamdih</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/100</button></span></div>
   <p class="ar">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</p>
   <p class="tr">100 times morning and evening — no one comes on the Day of Judgement with better, except someone who said the same or more.</p>
   <p class="ref">Muslim 2692 (Abu Hurairah) · Sahih</p>
 </div>
 
-<div class="z" data-n="100">
-  <div class="zh"><span class="zt">La ilaha illallah wahdahu… (10× or 100×)</span><button class="ct" type="button">0/100</button></div>
+<div class="z" data-n="100" data-am="860-873" data-ae="824-839">
+  <div class="zh"><span class="zt">La ilaha illallah wahdahu… (10× or 100×)</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/100</button></span></div>
   <p class="ar">لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ</p>
   <p class="tr">100 times a day: reward of freeing 10 slaves, 100 hasanah written, 100 sins erased, and a shield from syaitan for that day until evening.</p>
   <p class="ref">Bukhari 3293; Muslim 2691 (Abu Hurairah) · Sahih</p>
   <p class="fyi">Class booklet: <b>10× or 100×</b>. Said 10 times, it is like freeing four slaves from the descendants of Isma'il (Muslim 2693). Start with 10 if 100 feels heavy.</p>
 </div>
 
-<div class="z only-m" data-n="3">
-  <div class="zh"><span class="zt">Pagi only — the heaviest tasbih</span><button class="ct" type="button">0/3</button></div>
+<div class="z only-m" data-n="3" data-am="873-908">
+  <div class="zh"><span class="zt">Pagi only — the heaviest tasbih</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/3</button></span></div>
   <p class="ar">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ</p>
   <p class="tr">"Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, seredha diri-Nya, seberat 'Arasy-Nya, dan sebanyak tinta kalimah-Nya." — The Prophet ﷺ told Juwayriyah r.a., who had sat in zikir from Subuh till mid-morning, that these words three times outweigh all of it.</p>
   <p class="ref">Muslim 2726 (Juwayriyah) · Sahih</p>
 </div>
 
-<div class="z only-m" data-n="1">
-  <div class="zh"><span class="zt">Pagi only — after Subuh</span><button class="ct" type="button">0/1</button></div>
+<div class="z only-m" data-n="1" data-am="966-978">
+  <div class="zh"><span class="zt">Pagi only — after Subuh</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/1</button></span></div>
   <p class="ar">اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا</p>
   <p class="tr">"Ya Allah, aku memohon ilmu yang bermanfaat, rezeki yang baik, dan amalan yang diterima."</p>
   <p class="ref">Ibn Majah 925 (Ummu Salamah) · Sahih (al-Albani)</p>
 </div>
 
-<div class="z" data-n="100">
-  <div class="zh"><span class="zt">Istighfar &amp; taubat</span><button class="ct" type="button">0/100</button></div>
+<div class="z" data-n="100" data-am="978-1014" data-ae="947-984">
+  <div class="zh"><span class="zt">Istighfar &amp; taubat</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/100</button></span></div>
   <p class="ar">أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ</p>
   <p class="tr">"O people, repent to Allah — for I repent to Him a hundred times a day."</p>
   <p class="ref">Muslim 2702 (al-Agharr al-Muzani) · Sahih</p>
@@ -252,7 +272,7 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
 </div>
 
 <div class="z only-e" data-n="3">
-  <div class="zh"><span class="zt">Petang only — the perfect words of Allah</span><button class="ct" type="button">0/3</button></div>
+  <div class="zh"><span class="zt">Petang only — the perfect words of Allah</span><span class="bt"><button class="pl" type="button" aria-label="Listen">▶</button><button class="ct" type="button">0/3</button></span></div>
   <p class="ar">أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ</p>
   <p class="tr">"Aku berlindung dengan kalimah-kalimah Allah yang sempurna daripada kejahatan makhluk yang Dia ciptakan." — A man was stung by a scorpion at night; the Prophet ﷺ said had he said this in the evening, it would not have harmed him.</p>
   <p class="ref">Muslim 2709 (Abu Hurairah) · Sahih; 3× in Tirmidhi 3604b · Sahih</p>
@@ -268,7 +288,9 @@ body.e .sw .tm{display:none} body.e .sw .te{display:inline}
   <li><b>"Wa la takilni ila nafsi tarfata 'ain"</b> — don't leave me to myself even for a blink. The most capable person in the room still needs this.</li>
 </ul>
 
-<footer>Personal notes, compiled for revision and sharing. All ayat and hadith checked against quran.com, sunnah.com and dorar.net. Any mistakes are mine — please tegur. والله أعلم</footer>
+<div class="dock" id="dock" aria-live="polite"><div class="dk"><div class="dkv" id="dkv"><div id="ytp"></div></div><div class="dki"><b id="dkT"></b><span id="dkS"></span></div><button class="dkx" id="dkX" type="button">Stop</button></div></div>
+<audio id="qa" preload="none"></audio>
+<footer>Personal notes, compiled for revision and sharing. All ayat and hadith checked against quran.com, sunnah.com and dorar.net. Any mistakes are mine — please tegur.<br><span class="fyi">Audio: the duas play from Mufti Menk's own <a class="xref" href="https://www.youtube.com/watch?v=P8EIBksC0MA" target="_blank" rel="noopener">Morning Adhkar</a> and <a class="xref" href="https://www.youtube.com/watch?v=fQUbhEHetks" target="_blank" rel="noopener">Evening Adhkar</a> videos on YouTube. Ayat al-Kursi and the 3 Qul are recited by Mishary Rashid Alafasy, from Quran.com. He sometimes recites a zikir once where the count is more — keep going with the counter.</span> والله أعلم</footer>
 <script>
 (function(){
 var K='zikir-'+new Date().toISOString().slice(0,10),st={};
@@ -294,5 +316,31 @@ document.querySelector('.mode .reset').onclick=function(){zs.forEach(function(z,
 zs.forEach(function(z,i){z.querySelector('.ct').onclick=function(){var n=+z.dataset.n,c=st[key(i)]||0;st[key(i)]=c>=n?0:c+1;save();paint();if(navigator.vibrate)try{navigator.vibrate(c+1>=n?30:8)}catch(e){}}});
 paint();
 })();
+</script>
+
+<script>
+{
+const VID={m:'P8EIBksC0MA',e:'fQUbhEHetks'},QB='https://verses.quran.foundation/Alafasy/mp3/';
+const dock=document.getElementById('dock'),dkv=document.getElementById('dkv'),dkT=document.getElementById('dkT'),dkS=document.getElementById('dkS'),qa=document.getElementById('qa');
+const cards=[].slice.call(document.querySelectorAll('.z'));
+let yt=null,ytReady=false,pend=null,cur=null,qList=[],qi=0,endT=0,tick=null;
+function mode(){return document.body.classList.contains('e')?'e':'m'}
+function src(z){return z.dataset['a'+mode()]||''}
+function pad(n,w){return String(n).padStart(w,'0')}
+function qFiles(s){var f=[];s.split(',').forEach(function(p){var a=p.split(':'),r=a[1].split('-'),x=+r[0],y=+(r[1]||r[0]);for(var i=x;i<=y;i++)f.push(QB+pad(a[0],3)+pad(i,3)+'.mp3')});return f}
+function paintBtns(){cards.forEach(function(z){var b=z.querySelector('.pl'),s=src(z);if(!s){b.disabled=true;b.textContent='No audio yet';b.removeAttribute('aria-label')}else{b.disabled=false;b.setAttribute('aria-label','Listen');b.textContent=z===cur?'■':'▶'}b.classList.toggle('on',z===cur);z.classList.toggle('playing',z===cur)})}
+function stopAll(){clearInterval(tick);if(yt&&ytReady)try{yt.pauseVideo()}catch(e){}qa.pause();qList=[];cur=null;dock.classList.remove('open');document.documentElement.classList.remove('docked','dq');paintBtns()}
+function show(z,sub,isQ){cur=z;dkT.textContent=z.querySelector('.zt').textContent;dkS.textContent=sub;dkv.classList.toggle('q',isQ);dock.classList.add('open');document.documentElement.classList.add('docked');document.documentElement.classList.toggle('dq',isQ);paintBtns()}
+function playYT(z,s){var r=s.split('-'),a=Math.max(0,+r[0]-1),b=+r[1];if(qa)qa.pause();show(z,'Mufti Menk · '+(mode()==='e'?'Evening':'Morning')+' Adhkar',false);endT=b;var o={videoId:VID[mode()],startSeconds:a,endSeconds:b};if(ytReady)yt.loadVideoById(o);else pend=o}
+function playQ(z,s){clearInterval(tick);if(yt&&ytReady)try{yt.pauseVideo()}catch(e){}qList=qFiles(s);qi=0;show(z,'Mishary Rashid Alafasy · Quran.com',true);nextQ()}
+function nextQ(){if(qi>=qList.length){stopAll();return}qa.src=qList[qi++];var p=qa.play();if(p&&p.catch)p.catch(function(){stopAll()})}
+qa.addEventListener('ended',nextQ);
+cards.forEach(function(z){z.querySelector('.pl').addEventListener('click',function(){var s=src(z);if(!s)return;if(cur===z){stopAll();return}if(s.indexOf('q:')===0)playQ(z,s.slice(2));else playYT(z,s)})});
+document.getElementById('dkX').addEventListener('click',stopAll);
+document.querySelectorAll('.mode [data-set]').forEach(function(b){b.addEventListener('click',function(){setTimeout(function(){if(cur&&!src(cur))stopAll();else if(cur){var z=cur;cur=null;var s=src(z);if(s.indexOf('q:')===0)playQ(z,s.slice(2));else playYT(z,s)}else paintBtns()},0)})});
+window.onYouTubeIframeAPIReady=function(){yt=new YT.Player('ytp',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,modestbranding:1},events:{onReady:function(){ytReady=true;if(pend){yt.loadVideoById(pend);pend=null}},onStateChange:function(e){if(e.data===0&&cur&&!qList.length)stopAll()}}})};
+var t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);
+paintBtns();
+}
 </script>
 </body></html>
