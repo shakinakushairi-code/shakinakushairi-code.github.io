@@ -122,10 +122,11 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 
 .rw{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 2px;scroll-margin-top:140px}
 .rd{font:700 13px Mulish,sans-serif;border:1.5px solid var(--ink);background:var(--ink);color:#F3ECDF;padding:7px 14px;border-radius:999px;cursor:pointer}
-.rd[aria-expanded=true]{background:transparent;color:var(--ink)}
+.rd[aria-expanded=true]{background:transparent;color:var(--muted);border-color:var(--line);font-size:12px;padding:5px 12px}
+.aa{margin-left:auto;font:italic 700 15px Fraunces,serif;width:38px;height:32px;border:1.5px solid var(--line);background:#FFFDF8;color:var(--ink);border-radius:999px;cursor:pointer;padding:0}.aa[hidden]{display:none}.aa.on{background:var(--ink);color:#F3ECDF;border-color:var(--ink)}
 .pg{font:600 12.5px Mulish,sans-serif;color:var(--muted);margin:0}
 .rdr{background:#FFFDF8;border:1px solid var(--line);border-radius:6px;margin:10px 0 4px;padding:6px 12px 12px}
-.rt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:6px 0 8px;border-bottom:1px solid var(--line);font:700 12px Mulish,sans-serif}
+.rt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;padding:4px 0 6px;font:700 12px Mulish,sans-serif}.rt[hidden]{display:none}
 .rt button{font:700 12px Mulish,sans-serif;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:5px 11px;cursor:pointer}
 .rt button.on{background:var(--ink);color:#F3ECDF;border-color:var(--ink)}
 .rt .x{margin-left:auto}
@@ -139,6 +140,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .an{color:var(--accent);font-size:.8em;white-space:nowrap}
 .sur{text-align:center;margin:14px 0 6px;padding:8px 6px;border:1.5px solid var(--gold);border-radius:6px;background:var(--card)}
 .sur .sn{font:700 22px/1.4 Amiri,serif;color:var(--accent)}
+.sur .se{font:700 11px Mulish,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:-2px 0 2px}
 .sur .bs{font-family:"Amiri Quran",Amiri,serif;font-size:calc(var(--qs,26px) - 2px);line-height:2;direction:rtl}
 .sb{display:block;width:100%;margin:12px 0 4px;font:700 14px Mulish,sans-serif;border:1.5px dashed var(--accent);background:#FAF6EE;color:var(--accent);border-radius:8px;padding:10px;cursor:pointer}
 .sb.on{border-style:solid;background:#3F6B45;border-color:#3F6B45;color:#fff}
@@ -189,7 +191,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .rdr.night{background:#121815;border-color:#2b3530}
 .rdr.night .qt,.rdr.night .bs{color:#ECE4D0}.rdr.night .an{color:#E3A97E}
 .rdr.night .pn,.rdr.night .nv .wh{color:#9AA79E}.rdr.night .nv .wh b{color:#ECE4D0}
-.rdr.night .sur{background:#1b231f;border-color:#6b5a3a}.rdr.night .sur .sn{color:#E3A97E}
+.rdr.night .sur{background:#1b231f;border-color:#6b5a3a}.rdr.night .sur .se{color:#9AA79E}.rdr.night .sur .sn{color:#E3A97E}
 .rdr.night .ms{color:#A9B3AB}.rdr.night .qa{border-color:#2b3530}
 .rdr.night .rt{border-color:#2b3530}.rdr.night .rt button{background:#1b231f;color:#ECE4D0;border-color:#33403a}.rdr.night .rt button.on{background:#ECE4D0;color:#121815}
 .rdr.night .nv button{background:#ECE4D0;color:#121815;border-color:#ECE4D0}.rdr.night .nv button:disabled{background:transparent;color:#5d6a62;border-color:#2b3530}
@@ -260,7 +262,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 1 · Juz 1<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Fatihah 1:1 → Al-Baqarah 2:141</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 1" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 1">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 1 here</button><span class="pg">Pages 1–21</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 1 here</button><span class="pg">Pages 1–21</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/1" target="_blank" rel="noopener">Al-Fatihah 1:1–7</a></span><p>Al-Fatihah is a summary of the whole Quran: akidah, ibadah, akhlak. And notice the order in ayat 5: <i>na'budu</i> before <i>nasta'in</i>. Obey first, then ask.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-bismillah/">Bismillah</a> · <a class="xref" href="../notes/al-fatihah-ayat-2/">Ayat 2</a> · <a class="xref" href="../notes/al-fatihah-ayat-3-4/">Ayat 3–4</a> · <a class="xref" href="../notes/al-fatihah-ayat-5/">Ayat 5</a> · <a class="xref" href="../notes/al-fatihah-ayat-6/">Ayat 6</a> · <a class="xref" href="../notes/al-fatihah-ayat-7/">Ayat 7</a></p></div>
   </div>
@@ -270,7 +272,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 2 · Juz 2<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Baqarah 2:142–252</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 2" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 2">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 2 here</button><span class="pg">Pages 22–41</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 2 here</button><span class="pg">Pages 22–41</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/2/185" target="_blank" rel="noopener">Al-Baqarah 2:185</a></span><p>The Ramadan ayat calls the Quran <b>هُدًى لِّلنَّاسِ</b>, guidance for all people. Earlier, 2:2 calls it <b>هُدًى لِّلْمُتَّقِينَ</b>, guidance for those with taqwa. Two kinds of hidayah: knowledge, which anyone can pass on, and taufiq, which only Allah gives. Read, and ask Him for the second.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-6/">Al-Fatihah: Ayat 6</a></p></div>
   </div>
@@ -280,7 +282,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 3 · Juz 3<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Baqarah 2:253 → Ali 'Imran 3:92</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 3" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 3">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 3 here</button><span class="pg">Pages 42–62</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 3 here</button><span class="pg">Pages 42–62</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/3/31" target="_blank" rel="noopener">Ali 'Imran 3:31</a></span><p><i>Qul in kuntum tuhibbunallah fattabi'uni.</i> A claim of loving Allah is proven by <b>ittiba'</b>, following the Prophet ﷺ, not by feelings.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-6/">Al-Fatihah: Ayat 6</a> · <a class="xref" href="../notes/hakikat-kehidupan-dunia/">Hakikat Kehidupan Dunia</a>. Ayat al-Kursi (2:255) is in this juz too. It's on the <a class="xref" href="../notes/zikir-pagi-petang/">Zikir Pagi &amp; Petang</a> page.</p></div>
   </div>
@@ -290,7 +292,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 4 · Juz 4<span class="chev" aria-hidden="true">›</span></span><span class="rg">Ali 'Imran 3:93 → An-Nisa' 4:23</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 4" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 4">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 4 here</button><span class="pg">Pages 62–81</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 4 here</button><span class="pg">Pages 62–81</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/3/190-191" target="_blank" rel="noopener">Ali 'Imran 3:190–191</a></span><p>Ulul Albab remember Allah standing, sitting and lying down, and reflect on the creation of the heavens and the earth. Not just clever: a heart that remembers, with a mind that thinks.</p><p class="fyi">From my notes: <a class="xref" href="../notes/sirah-kelas-3/">Sirah Kelas 3</a></p></div>
   </div>
@@ -300,7 +302,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 5 · Juz 5<span class="chev" aria-hidden="true">›</span></span><span class="rg">An-Nisa' 4:24–147</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 5" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 5">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 5 here</button><span class="pg">Pages 82–101</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 5 here</button><span class="pg">Pages 82–101</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/4/82" target="_blank" rel="noopener">An-Nisa' 4:82</a></span><p><i>“Tidakkah mereka mentadabbur Al-Quran?”</i> If it were from other than Allah, they would find much contradiction in it. When two ayat seem to clash, treat it as a door to a deeper meaning.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-6/">Al-Fatihah: Ayat 6</a></p></div>
   </div>
@@ -310,7 +312,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 6 · Juz 6<span class="chev" aria-hidden="true">›</span></span><span class="rg">An-Nisa' 4:148 → Al-Ma'idah 5:81</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 6" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 6">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 6 here</button><span class="pg">Pages 102–121</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 6 here</button><span class="pg">Pages 102–121</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/5/3" target="_blank" rel="noopener">Al-Ma'idah 5:3</a></span><p>The greatest nikmat isn't wealth, health, position or children. It's Islam, iman and hidayah: <i>“Pada hari ini telah Aku sempurnakan bagi kamu agama kamu…”</i></p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-7/">Al-Fatihah: Ayat 7</a></p></div>
   </div>
@@ -320,7 +322,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 7 · Juz 7<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Ma'idah 5:82 → Al-An'am 6:110</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 7" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 7">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 7 here</button><span class="pg">Pages 121–141</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 7 here</button><span class="pg">Pages 121–141</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/6/32" target="_blank" rel="noopener">Al-An'am 6:32</a></span><p>Dunia is <b>la'ib</b> (main-main, no real faedah) and <b>lahw</b> (what distracts and melalaikan). The akhirah is better for those with taqwa. <i>Afala ta'qilun?</i></p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-at-takathur/">Surah At-Takathur</a></p></div>
   </div>
@@ -332,7 +334,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 8 · Juz 8<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-An'am 6:111 → Al-A'raf 7:87</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 8" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 8">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 8 here</button><span class="pg">Pages 142–161</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 8 here</button><span class="pg">Pages 142–161</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/6/162" target="_blank" rel="noopener">Al-An'am 6:162</a></span><p><i>“Sesungguhnya solatku, ibadahku, hidupku dan matiku hanyalah untuk Allah.”</i> Read it next to Al-Kauthar: pray and sacrifice sincerely for your Lord, from the best and not the leftovers.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-kauthar/">Surah Al-Kauthar</a></p></div>
   </div>
@@ -342,7 +344,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 9 · Juz 9<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-A'raf 7:88 → Al-Anfal 8:40</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 9" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 9">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 9 here</button><span class="pg">Pages 162–181</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 9 here</button><span class="pg">Pages 162–181</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/8/2" target="_blank" rel="noopener">Al-Anfal 8:2</a></span><p>True believers: when His ayat are recited to them, their iman increases. How do we know iman has increased? By more amal, like going from one page of Quran a day to more each day.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-bismillah/">Al-Fatihah: Bismillah</a></p></div>
   </div>
@@ -352,7 +354,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 10 · Juz 10<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Anfal 8:41 → At-Taubah 9:92</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 10" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 10">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 10 here</button><span class="pg">Pages 182–201</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 10 here</button><span class="pg">Pages 182–201</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/9/30" target="_blank" rel="noopener">At-Taubah 9:30</a></span><p>Allah records the claims that Uzair and Isa are sons of God. Surah Al-Ikhlas answers them in three words: <i>lam yalid wa lam yulad</i>.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-ikhlas/">Surah Al-Ikhlas</a></p></div>
   </div>
@@ -362,7 +364,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 11 · Juz 11<span class="chev" aria-hidden="true">›</span></span><span class="rg">At-Taubah 9:93 → Hud 11:5</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 11" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 11">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 11 here</button><span class="pg">Pages 201–221</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 11 here</button><span class="pg">Pages 201–221</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/10/62-63" target="_blank" rel="noopener">Yunus 10:62–63</a></span><p>The awliya' of Allah have no fear and no grief. The ayat defines a wali by iman and taqwa, so it isn't an exclusive title. It's open to us.</p><p class="fyi">From my notes: <a class="xref" href="../notes/asmaul-husna-al-mani/">Asmaul Husna: Al-Mani'</a></p></div>
   </div>
@@ -372,7 +374,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 12 · Juz 12<span class="chev" aria-hidden="true">›</span></span><span class="rg">Hud 11:6 → Yusuf 12:52</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 12" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 12">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 12 here</button><span class="pg">Pages 222–241</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 12 here</button><span class="pg">Pages 222–241</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/11/88" target="_blank" rel="noopener">Hud 11:88</a></span><p><i>'Alaihi tawakkaltu</i>: kepada-Nya <b>sahaja</b> aku bertawakkal. The same pattern as <i>iyyaka na'budu</i>. When the normal word order changes, ask what meaning it adds.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-5/">Al-Fatihah: Ayat 5</a></p></div>
   </div>
@@ -382,7 +384,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 13 · Juz 13<span class="chev" aria-hidden="true">›</span></span><span class="rg">Yusuf 12:53 → Ibrahim 14:52</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 13" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 13">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 13 here</button><span class="pg">Pages 242–261</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 13 here</button><span class="pg">Pages 242–261</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/13/28" target="_blank" rel="noopener">Ar-Ra'd 13:28</a></span><p><i>Ala bi dhikrillahi tatma'innul qulub.</i> With the remembrance of Allah, hearts find rest.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-3-4/">Al-Fatihah: Ayat 3–4</a></p></div>
   </div>
@@ -392,7 +394,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 14 · Juz 14<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Hijr 15:1 → An-Nahl 16:128</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 14" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 14">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 14 here</button><span class="pg">Pages 262–281</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 14 here</button><span class="pg">Pages 262–281</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/16/97" target="_blank" rel="noopener">An-Nahl 16:97</a></span><p>Good deeds with iman lead to <i>hayatan tayyibah</i>, a good life. In class it's on the list of what solat gives us.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-maryam-34-37/">Surah Maryam: Ayat 34–37</a></p></div>
   </div>
@@ -404,7 +406,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 15 · Juz 15<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Isra' 17:1 → Al-Kahf 18:74</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 15" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 15">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 15 here</button><span class="pg">Pages 282–301</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 15 here</button><span class="pg">Pages 282–301</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/18/46" target="_blank" rel="noopener">Al-Kahf 18:46</a></span><p>Harta and anak are the perhiasan of this world, but <b>al-baqiyat as-salihat</b>, the deeds that last, are better. Examples from class: zikir pagi-petang, reading and learning the Quran, berdakwah.</p><p class="fyi">From my notes: <a class="xref" href="../notes/hakikat-kehidupan-dunia/">Hakikat Kehidupan Dunia</a></p></div>
   </div>
@@ -414,7 +416,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 16 · Juz 16<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Kahf 18:75 → Ta-Ha 20:135</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 16" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 16">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 16 here</button><span class="pg">Pages 302–321</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 16 here</button><span class="pg">Pages 302–321</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/19/23-37" target="_blank" rel="noopener">Maryam 19:23–37</a></span><p>Maryam, alone in labour, was told: don't grieve, shake the palm, eat, stay silent. And Nabi Isa's first words from the cradle: <i>“Aku hamba Allah.”</i></p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-maryam-23-34/">Surah Maryam: Ayat 23–34</a> · <a class="xref" href="../notes/surah-maryam-34-37/">Ayat 34–37</a></p></div>
   </div>
@@ -424,7 +426,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 17 · Juz 17<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Anbiya' 21:1 → Al-Hajj 22:78</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 17" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 17">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 17 here</button><span class="pg">Pages 322–341</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 17 here</button><span class="pg">Pages 322–341</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb none"><span class="tk2">Tadabbur</span><p>None of my class notes cover this juz yet.</p></div>
   </div>
@@ -434,7 +436,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 18 · Juz 18<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Mu'minun 23:1 → Al-Furqan 25:20</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 18" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 18">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 18 here</button><span class="pg">Pages 342–361</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 18 here</button><span class="pg">Pages 342–361</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/23/99-100" target="_blank" rel="noopener">Al-Mu'minun 23:99–100</a></span><p><i>“Rabbi irji'un”</i>, let me go back so I can do good. <i>Kalla.</i> Time is the capital we're spending, and it can't be asked for again.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-asr/">Surah Al-'Asr</a> · <a class="xref" href="../notes/surah-at-takathur/">Surah At-Takathur</a></p></div>
   </div>
@@ -444,7 +446,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 19 · Juz 19<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Furqan 25:21 → An-Naml 27:55</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 19" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 19">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 19 here</button><span class="pg">Pages 362–381</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 19 here</button><span class="pg">Pages 362–381</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/26/88-89" target="_blank" rel="noopener">Ash-Shu'ara' 26:88–89</a></span><p>On that Day harta and anak are of no use, except for whoever comes to Allah with a <b>qalbun salim</b>, a sound heart.</p><p class="fyi">From my notes: <a class="xref" href="../notes/hakikat-kehidupan-dunia/">Hakikat Kehidupan Dunia</a></p></div>
   </div>
@@ -454,7 +456,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 20 · Juz 20<span class="chev" aria-hidden="true">›</span></span><span class="rg">An-Naml 27:56 → Al-'Ankabut 29:45</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 20" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 20">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 20 here</button><span class="pg">Pages 382–401</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 20 here</button><span class="pg">Pages 382–401</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/28/77" target="_blank" rel="noopener">Al-Qasas 28:77</a></span><p><i>“…dan janganlah engkau lupakan bahagianmu di dunia.”</i> Dunia is blameworthy when it becomes the goal, not when it's a tool.</p><p class="fyi">From my notes: <a class="xref" href="../notes/hakikat-kehidupan-dunia/">Hakikat Kehidupan Dunia</a></p></div>
   </div>
@@ -466,7 +468,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 21 · Juz 21<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-'Ankabut 29:46 → Al-Ahzab 33:30</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 21" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 21">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 21 here</button><span class="pg">Pages 402–421</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 21 here</button><span class="pg">Pages 402–421</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/32/15" target="_blank" rel="noopener">As-Sajdah 32:15</a></span><p>When reminded, they fall in sujud straight away: immediate obedience, no bargaining.</p><p class="fyi">From my notes: <a class="xref" href="../notes/sirah-kelas-1/">Sirah Kelas 1</a></p></div>
   </div>
@@ -476,7 +478,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 22 · Juz 22<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Ahzab 33:31 → Yasin 36:27</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 22" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 22">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 22 here</button><span class="pg">Pages 422–441</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 22 here</button><span class="pg">Pages 422–441</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/35/2" target="_blank" rel="noopener">Fatir 35:2</a></span><p>What Allah opens of His mercy, no one can hold back; what He holds back, no one can release. Some “no”s are protection.</p><p class="fyi">From my notes: <a class="xref" href="../notes/asmaul-husna-al-mani/">Asmaul Husna: Al-Mani'</a></p></div>
   </div>
@@ -486,7 +488,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 23 · Juz 23<span class="chev" aria-hidden="true">›</span></span><span class="rg">Yasin 36:28 → Az-Zumar 39:31</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 23" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 23">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 23 here</button><span class="pg">Pages 442–461</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 23 here</button><span class="pg">Pages 442–461</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/38/29" target="_blank" rel="noopener">Sad 38:29</a></span><p><i>“Kitab yang Kami turunkan kepadamu, penuh keberkatan, supaya mereka mentadabbur ayat-ayatnya.”</i> The Quran's rights over us: <b>baca → faham → amal</b>. Reading is only the first step.</p><p class="fyi">From my notes: <a class="xref" href="../notes/sirah-kelas-2/">Sirah Kelas 2</a> · <a class="xref" href="../notes/sirah-kelas-3/">Sirah Kelas 3</a></p></div>
   </div>
@@ -496,7 +498,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 24 · Juz 24<span class="chev" aria-hidden="true">›</span></span><span class="rg">Az-Zumar 39:32 → Fussilat 41:46</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 24" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 24">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 24 here</button><span class="pg">Pages 462–481</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 24 here</button><span class="pg">Pages 462–481</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/39/53" target="_blank" rel="noopener">Az-Zumar 39:53</a></span><p><i>“Wahai hamba-hamba-Ku yang telah melampaui batas terhadap diri sendiri, janganlah kamu berputus asa daripada rahmat Allah.”</i> His rahmat comes before His anger.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-bismillah/">Al-Fatihah: Bismillah</a></p></div>
   </div>
@@ -506,7 +508,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 25 · Juz 25<span class="chev" aria-hidden="true">›</span></span><span class="rg">Fussilat 41:47 → Al-Jathiyah 45:37</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 25" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 25">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 25 here</button><span class="pg">Pages 482–502</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 25 here</button><span class="pg">Pages 482–502</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/43/67" target="_blank" rel="noopener">Az-Zukhruf 43:67</a></span><p>Close friends become enemies on that Day, except the muttaqin. Everyone will claim their rights, even between parents and children.</p><p class="fyi">From my notes: <a class="xref" href="../notes/asmaul-husna-al-mani/">Asmaul Husna: Al-Mani'</a> · <a class="xref" href="../notes/al-fatihah-ayat-3-4/">Al-Fatihah: Ayat 3–4</a></p></div>
   </div>
@@ -516,7 +518,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 26 · Juz 26<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Ahqaf 46:1 → Adh-Dhariyat 51:30</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 26" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 26">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 26 here</button><span class="pg">Pages 502–521</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 26 here</button><span class="pg">Pages 502–521</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/47/24" target="_blank" rel="noopener">Muhammad 47:24</a></span><p><i>“Tidakkah mereka mentadabbur Al-Quran, atau adakah hati mereka telah terkunci?”</i> Refusing to reflect is described as a locked heart. A rebuke, not just a suggestion.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-falaq/">Surah Al-Falaq</a></p></div>
   </div>
@@ -526,7 +528,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 27 · Juz 27<span class="chev" aria-hidden="true">›</span></span><span class="rg">Adh-Dhariyat 51:31 → Al-Hadid 57:29</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 27" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 27">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 27 here</button><span class="pg">Pages 522–541</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 27 here</button><span class="pg">Pages 522–541</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/51/56-58" target="_blank" rel="noopener">Adh-Dhariyat 51:56–58</a></span><p>We were created to worship Him, and He is Ar-Razzaq. The means must still be pursued: tawakkal doesn't cancel effort.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-5/">Al-Fatihah: Ayat 5</a></p></div>
   </div>
@@ -536,7 +538,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 28 · Juz 28<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Mujadilah 58:1 → At-Tahrim 66:12</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 28" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 28">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 28 here</button><span class="pg">Pages 542–561</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 28 here</button><span class="pg">Pages 542–561</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/63/9-10" target="_blank" rel="noopener">Al-Munafiqun 63:9–10</a></span><p>Don't let harta and anak (and cucu too) distract you from remembering Allah. And give before death comes, before we're the one asking for <i>“sedikit masa lagi, supaya aku dapat bersedekah.”</i></p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-at-takathur/">Surah At-Takathur</a> · <a class="xref" href="../notes/surah-al-asr/">Surah Al-'Asr</a></p></div>
   </div>
@@ -546,7 +548,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 29 · Juz 29<span class="chev" aria-hidden="true">›</span></span><span class="rg">Al-Mulk 67:1 → Al-Mursalat 77:50</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 29" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 29">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 29 here</button><span class="pg">Pages 562–581</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 29 here</button><span class="pg">Pages 562–581</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/67/2" target="_blank" rel="noopener">Al-Mulk 67:2</a></span><p><i>Ayyukum ahsanu 'amala</i>: the ayat says <b>ahsan</b> (best), not <b>akthar</b> (most). The best deed is the most sincere and the most in line with the sunnah.</p><p class="fyi">From my notes: <a class="xref" href="../notes/al-fatihah-ayat-5/">Al-Fatihah: Ayat 5</a></p></div>
   </div>
@@ -556,7 +558,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="zh"><span><span class="zt">Day 30 · Juz 30<span class="chev" aria-hidden="true">›</span></span><span class="rg">An-Naba' 78:1 → An-Nas 114:6</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 30" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 30">0/5</button></span></div>
   <div class="zb">
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
-  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 30 here</button><span class="pg">Pages 582–604</span></div>
+  <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 30 here</button><span class="pg">Pages 582–604</span><button class="aa" type="button" aria-label="Reading settings" aria-expanded="false" hidden>Aa</button></div>
   <div class="rdr" hidden></div>
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/juz/30" target="_blank" rel="noopener">Juz 'Amma</a></span><p>Most of my class notes are in this juz. At-Takathur sums it up: we get distracted by “more” until we reach the grave.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-fil/">Al-Fil</a> · <a class="xref" href="../notes/surah-quraysh/">Quraysh</a> · <a class="xref" href="../notes/surah-al-maun/">Al-Ma'un</a> · <a class="xref" href="../notes/surah-al-kauthar/">Al-Kauthar</a> · <a class="xref" href="../notes/surah-al-asr/">Al-'Asr</a> · <a class="xref" href="../notes/surah-at-takathur/">At-Takathur</a> · <a class="xref" href="../notes/surah-al-humazah/">Al-Humazah</a> · <a class="xref" href="../notes/surah-al-ikhlas/">Al-Ikhlas</a> · <a class="xref" href="../notes/surah-al-falaq/">Al-Falaq</a> · <a class="xref" href="../notes/surah-an-nas/">An-Nas</a></p></div>
   </div>
@@ -719,11 +721,11 @@ function sitOf(d,pi){var k=0;for(var x=0;x<5;x++)if(pi>=d.st0[x])k=x;return k}
 function lastOf(d,k){return k<4?d.st0[k+1]-1:d.pages.length-1}
 function draw(i,box,pi){
  var d=cache[i],n=d.pages.length;pi=Math.max(0,Math.min(n-1,pi));var now=Date.now(),same=box._ji===i&&box._pi===pi;if(box._ji===i&&box._pg!=null&&pi>box._pi&&now-box._t0>=MS)markp(i,box._pg);if(!same)box._t0=now;pos[i]=pi;last={i:i,p:d.pages[pi].p};sp();
- var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"><button type="button" class="m'+(pref.ms?' on':'')+'">Maksud (Malay)</button><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="nt'+(pref.nt?' on':'')+'">Night</button><button type="button" class="x">Close</button></div>';
+ var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"'+(box._st?'':' hidden')+'><button type="button" class="m'+(pref.ms?' on':'')+'">Maksud (Malay)</button><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="nt'+(pref.nt?' on':'')+'">Night</button></div>';
  var nav='<div class="nv"><button type="button" class="pv"'+(pi===0?' disabled':'')+'>‹ Back</button><span class="wh"><b>Page '+pg.p+'</b>'+SIT[k]+' · '+(pi-d.st0[k]+1)+' of '+(lastOf(d,k)-d.st0[k]+1)+'<span class="rk" data-p="'+pg.p+'">'+(isR(i,pg.p)?' · ✓ counted':'')+'</span></span><button type="button" class="nx"'+(pi===n-1?' disabled':'')+'>Next ›</button></div>';
  h+=nav+'<div class="qp">';var open=false;
  pg.a.forEach(function(v){
-  if(v[1]===1){if(open){h+='</div>';open=false}h+='<div class="sur"><div class="sn">'+esc(d.s[v[0]])+'</div>'+(v[5]?'<div class="bs">'+esc(v[5])+'</div>':'')+'</div>'}
+  if(v[1]===1){if(open){h+='</div>';open=false}h+='<div class="sur"><div class="sn">'+esc(d.s[v[0]])+'</div><div class="se">Surah '+SN[v[0]-1]+' · '+v[0]+'</div>'+(v[5]?'<div class="bs">'+esc(v[5])+'</div>':'')+'</div>'}
   if(!open){h+='<div class="qt">';open=true}
   var on=mk&&mk.i===i&&mk.s===v[0]&&mk.a===v[1],t='<span class="ayh'+(on?' mk':'')+'" data-s="'+v[0]+'" data-a="'+v[1]+'">'+esc(v[3])+' <button type="button" class="an" aria-label="Mark ayah '+v[0]+':'+v[1]+' as where I stopped">﴿'+ar(v[1])+'﴾</button></span> ';
   h+=pref.ms?'<span class="qa">'+t+'<span class="ms"><b>'+v[0]+':'+v[1]+'</b>'+esc(v[4])+'</span></span>':t;});
@@ -738,7 +740,6 @@ function draw(i,box,pi){
  box.querySelector('.nt').onclick=function(){pref.nt=pref.nt?0:1;sp();draw(i,box,pi)};
  box.querySelector('.m').onclick=function(){pref.ms=pref.ms?0:1;sp();draw(i,box,pi)};
  box.querySelectorAll('.fs').forEach(function(b){b.onclick=function(){pref.qs=Math.max(18,Math.min(40,pref.qs+ +b.dataset.d));sp();box.style.setProperty('--qs',pref.qs+'px')}});
- box.querySelector('.x').onclick=function(){toggle(i,false)};
  box.querySelectorAll('.pv').forEach(function(b){b.onclick=function(){draw(i,box,pi-1);top(i)}});
  box.querySelectorAll('.nx').forEach(function(b){b.onclick=function(){draw(i,box,pi+1);top(i)}});
  var sb=box.querySelector('.sb');if(sb)sb.onclick=function(){var kk=+sb.dataset.k;if(!sitOn(i,kk-1)){setc(i,kk,SIT[kk-1]+' ticked · Juz '+(i+1))}
@@ -754,7 +755,7 @@ function swipe(i,box){if(box._sw)return;box._sw=1;var x0=0,y0=0;
   var n=cache[i].pages.length,p=box._pi+(dx>0?1:-1);if(p<0||p>=n)return;draw(i,box,p);top(i)},{passive:true})}
 function toggle(i,show,k,pg){
  var z=zs[i],box=z.querySelector('.rdr'),btn=z.querySelector('.rd');
- if(show===undefined)show=box.hidden;box.hidden=!show;btn.setAttribute('aria-expanded',show);btn.textContent=show?'Hide Juz '+(i+1):'Read Juz '+(i+1)+' here';
+ if(show===undefined)show=box.hidden;box.hidden=!show;btn.setAttribute('aria-expanded',show);btn.textContent=show?'✕ Close':'Read Juz '+(i+1)+' here';var ab=z.querySelector('.aa');ab.hidden=!show;if(!ab._on){ab._on=1;ab.onclick=function(){box._st=!box._st;ab.setAttribute('aria-expanded',!!box._st);ab.classList.toggle('on',!!box._st);var r=box.querySelector('.rt');if(r)r.hidden=!box._st}}
  if(!show){clearTimeout(box._dt);box._ji=null;z.querySelectorAll('.sit button').forEach(function(b){b.classList.remove('cur')});if(!document.querySelector('.rdr:not([hidden])'))lock(false);z.scrollIntoView({block:'start'});return}
  lock(true);swipe(i,box);openz(i,true);
  function go(){var d=cache[i],c=st[i]||0,p;
