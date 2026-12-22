@@ -105,7 +105,8 @@ body.sealed #rcv .again,body.sealed #rcv .me,body.sealed .home{opacity:0}
 .efor .n{font:italic 400 clamp(30px,9vw,38px)/1.15 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144;margin-top:6px;word-break:break-word}
 .efor .f{font:400 14px Mulish,sans-serif;color:rgba(251,246,236,.72);margin-top:4px}
 .efor .f b{color:#FBF6EC;font-weight:700}
-.env{position:relative;width:min(84vw,350px);aspect-ratio:3/2;cursor:pointer;animation:float 5.5s ease-in-out infinite,rise 1.2s cubic-bezier(.2,.7,.2,1) both .35s;-webkit-tap-highlight-color:transparent;transition:transform 1.3s cubic-bezier(.5,0,.3,1),opacity 1.1s ease}
+.env{position:relative;width:min(84vw,350px);aspect-ratio:3/2;cursor:pointer;animation:float 5.5s ease-in-out infinite,fadein 1.2s ease both .35s;-webkit-tap-highlight-color:transparent;transition:transform 1.3s cubic-bezier(.5,0,.3,1),opacity 1.1s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
 @keyframes float{0%,100%{transform:translateY(0) rotateX(8deg) rotate(-1.2deg)}50%{transform:translateY(-9px) rotateX(3deg) rotate(1deg)}}
 .envw.op .env{animation-play-state:paused}
 .env.sink{transform:translateY(70px) scale(.96);opacity:0}
@@ -265,7 +266,7 @@ if(to||fr){document.getElementById('rcv').hidden=false;
  if(!rm){document.body.classList.add('sealed');scrollTo(0,0);
   var env=document.getElementById('env'),ew=document.getElementById('envw'),busy=false;
   var st=document.querySelector('#rcv .stage'),cd=st.querySelector('.card'),pk=env.querySelector('.pk');
-  var at=function(ms,f){setTimeout(f,ms)};
+  var SL=location.hash=='#slow'?4:1,at=function(ms,f){setTimeout(f,ms*SL)};
   var open=function(){if(busy)return;busy=true;ew.classList.add('op');env.classList.add('s1');
    for(var k=0;k<20;k++){var bp=document.createElement('span');bp.className='bp';var an=Math.PI*2*k/20+Math.random()*.25,ds=50+Math.random()*80;bp.style.setProperty('--dx',(Math.cos(an)*ds).toFixed(1)+'px');bp.style.setProperty('--dy',(Math.sin(an)*ds).toFixed(1)+'px');bp.style.animationDelay=(Math.random()*.15).toFixed(2)+'s';env.appendChild(bp)}
    at(900,function(){env.classList.add('s2')});
