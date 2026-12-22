@@ -87,7 +87,10 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .zt{font:800 8.5pt Mulish;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:block}
 .rg{display:block;font:600 15px/1.3 Fraunces,serif;color:var(--ink);margin-top:2px}
 .ct{flex:none;font:800 13px Mulish,sans-serif;min-width:64px;padding:7px 12px;border-radius:999px;border:1.5px solid var(--accent);background:#FFFDF8;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent}
-.ct:active{transform:scale(.96)}
+.ct:active,.cm:active{transform:scale(.96)}
+.cw{display:flex;gap:6px;align-items:center;flex:none}
+.cm{flex:none;width:36px;height:34px;font:800 18px/1 Mulish,sans-serif;border-radius:999px;border:1.5px solid var(--line);background:#FFFDF8;color:var(--muted);cursor:pointer;padding:0}
+.cm[hidden]{display:none}
 .sit{display:flex;gap:4px;margin:8px 0 2px}
 .sit button{flex:1;min-width:0;font:700 11px Mulish,sans-serif;text-align:center;padding:7px 0;border-radius:5px;background:#FFFDF8;color:var(--ink);border:1px solid var(--line);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .sit button.on{background:#3F6B45;border-color:#3F6B45;color:#fff}
@@ -237,7 +240,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <p class="wk">Week 1 · Days 1–7</p>
 
 <div class="z j" id="juz-1" data-n="5">
-  <div class="zh"><span><span class="zt">Day 1 · Juz 1</span><span class="rg">Al-Fatihah 1:1 → Al-Baqarah 2:141</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 1">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 1 · Juz 1</span><span class="rg">Al-Fatihah 1:1 → Al-Baqarah 2:141</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 1" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 1">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 1 here</button><span class="pg">Pages 1–21</span></div>
   <div class="rdr" hidden></div>
@@ -245,7 +248,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-2" data-n="5">
-  <div class="zh"><span><span class="zt">Day 2 · Juz 2</span><span class="rg">Al-Baqarah 2:142–252</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 2">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 2 · Juz 2</span><span class="rg">Al-Baqarah 2:142–252</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 2" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 2">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 2 here</button><span class="pg">Pages 22–41</span></div>
   <div class="rdr" hidden></div>
@@ -253,7 +256,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-3" data-n="5">
-  <div class="zh"><span><span class="zt">Day 3 · Juz 3</span><span class="rg">Al-Baqarah 2:253 → Ali 'Imran 3:92</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 3">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 3 · Juz 3</span><span class="rg">Al-Baqarah 2:253 → Ali 'Imran 3:92</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 3" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 3">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 3 here</button><span class="pg">Pages 42–62</span></div>
   <div class="rdr" hidden></div>
@@ -261,7 +264,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-4" data-n="5">
-  <div class="zh"><span><span class="zt">Day 4 · Juz 4</span><span class="rg">Ali 'Imran 3:93 → An-Nisa' 4:23</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 4">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 4 · Juz 4</span><span class="rg">Ali 'Imran 3:93 → An-Nisa' 4:23</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 4" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 4">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 4 here</button><span class="pg">Pages 62–81</span></div>
   <div class="rdr" hidden></div>
@@ -269,7 +272,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-5" data-n="5">
-  <div class="zh"><span><span class="zt">Day 5 · Juz 5</span><span class="rg">An-Nisa' 4:24–147</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 5">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 5 · Juz 5</span><span class="rg">An-Nisa' 4:24–147</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 5" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 5">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 5 here</button><span class="pg">Pages 82–101</span></div>
   <div class="rdr" hidden></div>
@@ -277,7 +280,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-6" data-n="5">
-  <div class="zh"><span><span class="zt">Day 6 · Juz 6</span><span class="rg">An-Nisa' 4:148 → Al-Ma'idah 5:81</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 6">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 6 · Juz 6</span><span class="rg">An-Nisa' 4:148 → Al-Ma'idah 5:81</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 6" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 6">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 6 here</button><span class="pg">Pages 102–121</span></div>
   <div class="rdr" hidden></div>
@@ -285,7 +288,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-7" data-n="5">
-  <div class="zh"><span><span class="zt">Day 7 · Juz 7</span><span class="rg">Al-Ma'idah 5:82 → Al-An'am 6:110</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 7">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 7 · Juz 7</span><span class="rg">Al-Ma'idah 5:82 → Al-An'am 6:110</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 7" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 7">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 7 here</button><span class="pg">Pages 121–141</span></div>
   <div class="rdr" hidden></div>
@@ -295,7 +298,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <p class="wk">Week 2 · Days 8–14</p>
 
 <div class="z j" id="juz-8" data-n="5">
-  <div class="zh"><span><span class="zt">Day 8 · Juz 8</span><span class="rg">Al-An'am 6:111 → Al-A'raf 7:87</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 8">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 8 · Juz 8</span><span class="rg">Al-An'am 6:111 → Al-A'raf 7:87</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 8" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 8">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 8 here</button><span class="pg">Pages 142–161</span></div>
   <div class="rdr" hidden></div>
@@ -303,7 +306,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-9" data-n="5">
-  <div class="zh"><span><span class="zt">Day 9 · Juz 9</span><span class="rg">Al-A'raf 7:88 → Al-Anfal 8:40</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 9">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 9 · Juz 9</span><span class="rg">Al-A'raf 7:88 → Al-Anfal 8:40</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 9" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 9">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 9 here</button><span class="pg">Pages 162–181</span></div>
   <div class="rdr" hidden></div>
@@ -311,7 +314,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-10" data-n="5">
-  <div class="zh"><span><span class="zt">Day 10 · Juz 10</span><span class="rg">Al-Anfal 8:41 → At-Taubah 9:92</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 10">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 10 · Juz 10</span><span class="rg">Al-Anfal 8:41 → At-Taubah 9:92</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 10" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 10">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 10 here</button><span class="pg">Pages 182–201</span></div>
   <div class="rdr" hidden></div>
@@ -319,7 +322,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-11" data-n="5">
-  <div class="zh"><span><span class="zt">Day 11 · Juz 11</span><span class="rg">At-Taubah 9:93 → Hud 11:5</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 11">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 11 · Juz 11</span><span class="rg">At-Taubah 9:93 → Hud 11:5</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 11" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 11">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 11 here</button><span class="pg">Pages 201–221</span></div>
   <div class="rdr" hidden></div>
@@ -327,7 +330,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-12" data-n="5">
-  <div class="zh"><span><span class="zt">Day 12 · Juz 12</span><span class="rg">Hud 11:6 → Yusuf 12:52</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 12">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 12 · Juz 12</span><span class="rg">Hud 11:6 → Yusuf 12:52</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 12" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 12">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 12 here</button><span class="pg">Pages 222–241</span></div>
   <div class="rdr" hidden></div>
@@ -335,7 +338,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-13" data-n="5">
-  <div class="zh"><span><span class="zt">Day 13 · Juz 13</span><span class="rg">Yusuf 12:53 → Ibrahim 14:52</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 13">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 13 · Juz 13</span><span class="rg">Yusuf 12:53 → Ibrahim 14:52</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 13" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 13">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 13 here</button><span class="pg">Pages 242–261</span></div>
   <div class="rdr" hidden></div>
@@ -343,7 +346,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-14" data-n="5">
-  <div class="zh"><span><span class="zt">Day 14 · Juz 14</span><span class="rg">Al-Hijr 15:1 → An-Nahl 16:128</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 14">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 14 · Juz 14</span><span class="rg">Al-Hijr 15:1 → An-Nahl 16:128</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 14" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 14">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 14 here</button><span class="pg">Pages 262–281</span></div>
   <div class="rdr" hidden></div>
@@ -353,7 +356,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <p class="wk">Week 3 · Days 15–20</p>
 
 <div class="z j" id="juz-15" data-n="5">
-  <div class="zh"><span><span class="zt">Day 15 · Juz 15</span><span class="rg">Al-Isra' 17:1 → Al-Kahf 18:74</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 15">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 15 · Juz 15</span><span class="rg">Al-Isra' 17:1 → Al-Kahf 18:74</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 15" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 15">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 15 here</button><span class="pg">Pages 282–301</span></div>
   <div class="rdr" hidden></div>
@@ -361,7 +364,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-16" data-n="5">
-  <div class="zh"><span><span class="zt">Day 16 · Juz 16</span><span class="rg">Al-Kahf 18:75 → Ta-Ha 20:135</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 16">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 16 · Juz 16</span><span class="rg">Al-Kahf 18:75 → Ta-Ha 20:135</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 16" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 16">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 16 here</button><span class="pg">Pages 302–321</span></div>
   <div class="rdr" hidden></div>
@@ -369,7 +372,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-17" data-n="5">
-  <div class="zh"><span><span class="zt">Day 17 · Juz 17</span><span class="rg">Al-Anbiya' 21:1 → Al-Hajj 22:78</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 17">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 17 · Juz 17</span><span class="rg">Al-Anbiya' 21:1 → Al-Hajj 22:78</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 17" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 17">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 17 here</button><span class="pg">Pages 322–341</span></div>
   <div class="rdr" hidden></div>
@@ -377,7 +380,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-18" data-n="5">
-  <div class="zh"><span><span class="zt">Day 18 · Juz 18</span><span class="rg">Al-Mu'minun 23:1 → Al-Furqan 25:20</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 18">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 18 · Juz 18</span><span class="rg">Al-Mu'minun 23:1 → Al-Furqan 25:20</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 18" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 18">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 18 here</button><span class="pg">Pages 342–361</span></div>
   <div class="rdr" hidden></div>
@@ -385,7 +388,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-19" data-n="5">
-  <div class="zh"><span><span class="zt">Day 19 · Juz 19</span><span class="rg">Al-Furqan 25:21 → An-Naml 27:55</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 19">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 19 · Juz 19</span><span class="rg">Al-Furqan 25:21 → An-Naml 27:55</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 19" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 19">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 19 here</button><span class="pg">Pages 362–381</span></div>
   <div class="rdr" hidden></div>
@@ -393,7 +396,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-20" data-n="5">
-  <div class="zh"><span><span class="zt">Day 20 · Juz 20</span><span class="rg">An-Naml 27:56 → Al-'Ankabut 29:45</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 20">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 20 · Juz 20</span><span class="rg">An-Naml 27:56 → Al-'Ankabut 29:45</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 20" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 20">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 20 here</button><span class="pg">Pages 382–401</span></div>
   <div class="rdr" hidden></div>
@@ -403,7 +406,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <p class="wk">The last ten · Days 21–30</p>
 
 <div class="z j" id="juz-21" data-n="5">
-  <div class="zh"><span><span class="zt">Day 21 · Juz 21</span><span class="rg">Al-'Ankabut 29:46 → Al-Ahzab 33:30</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 21">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 21 · Juz 21</span><span class="rg">Al-'Ankabut 29:46 → Al-Ahzab 33:30</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 21" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 21">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 21 here</button><span class="pg">Pages 402–421</span></div>
   <div class="rdr" hidden></div>
@@ -411,7 +414,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-22" data-n="5">
-  <div class="zh"><span><span class="zt">Day 22 · Juz 22</span><span class="rg">Al-Ahzab 33:31 → Yasin 36:27</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 22">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 22 · Juz 22</span><span class="rg">Al-Ahzab 33:31 → Yasin 36:27</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 22" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 22">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 22 here</button><span class="pg">Pages 422–441</span></div>
   <div class="rdr" hidden></div>
@@ -419,7 +422,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-23" data-n="5">
-  <div class="zh"><span><span class="zt">Day 23 · Juz 23</span><span class="rg">Yasin 36:28 → Az-Zumar 39:31</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 23">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 23 · Juz 23</span><span class="rg">Yasin 36:28 → Az-Zumar 39:31</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 23" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 23">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 23 here</button><span class="pg">Pages 442–461</span></div>
   <div class="rdr" hidden></div>
@@ -427,7 +430,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-24" data-n="5">
-  <div class="zh"><span><span class="zt">Day 24 · Juz 24</span><span class="rg">Az-Zumar 39:32 → Fussilat 41:46</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 24">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 24 · Juz 24</span><span class="rg">Az-Zumar 39:32 → Fussilat 41:46</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 24" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 24">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 24 here</button><span class="pg">Pages 462–481</span></div>
   <div class="rdr" hidden></div>
@@ -435,7 +438,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-25" data-n="5">
-  <div class="zh"><span><span class="zt">Day 25 · Juz 25</span><span class="rg">Fussilat 41:47 → Al-Jathiyah 45:37</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 25">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 25 · Juz 25</span><span class="rg">Fussilat 41:47 → Al-Jathiyah 45:37</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 25" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 25">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 25 here</button><span class="pg">Pages 482–502</span></div>
   <div class="rdr" hidden></div>
@@ -443,7 +446,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-26" data-n="5">
-  <div class="zh"><span><span class="zt">Day 26 · Juz 26</span><span class="rg">Al-Ahqaf 46:1 → Adh-Dhariyat 51:30</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 26">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 26 · Juz 26</span><span class="rg">Al-Ahqaf 46:1 → Adh-Dhariyat 51:30</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 26" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 26">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 26 here</button><span class="pg">Pages 502–521</span></div>
   <div class="rdr" hidden></div>
@@ -451,7 +454,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-27" data-n="5">
-  <div class="zh"><span><span class="zt">Day 27 · Juz 27</span><span class="rg">Adh-Dhariyat 51:31 → Al-Hadid 57:29</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 27">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 27 · Juz 27</span><span class="rg">Adh-Dhariyat 51:31 → Al-Hadid 57:29</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 27" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 27">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 27 here</button><span class="pg">Pages 522–541</span></div>
   <div class="rdr" hidden></div>
@@ -459,7 +462,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-28" data-n="5">
-  <div class="zh"><span><span class="zt">Day 28 · Juz 28</span><span class="rg">Al-Mujadilah 58:1 → At-Tahrim 66:12</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 28">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 28 · Juz 28</span><span class="rg">Al-Mujadilah 58:1 → At-Tahrim 66:12</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 28" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 28">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 28 here</button><span class="pg">Pages 542–561</span></div>
   <div class="rdr" hidden></div>
@@ -467,7 +470,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-29" data-n="5">
-  <div class="zh"><span><span class="zt">Day 29 · Juz 29</span><span class="rg">Al-Mulk 67:1 → Al-Mursalat 77:50</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 29">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 29 · Juz 29</span><span class="rg">Al-Mulk 67:1 → Al-Mursalat 77:50</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 29" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 29">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 29 here</button><span class="pg">Pages 562–581</span></div>
   <div class="rdr" hidden></div>
@@ -475,7 +478,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 </div>
 
 <div class="z j" id="juz-30" data-n="5">
-  <div class="zh"><span><span class="zt">Day 30 · Juz 30</span><span class="rg">An-Naba' 78:1 → An-Nas 114:6</span></span><button class="ct" type="button" aria-label="Tick one sitting for Juz 30">0/5</button></div>
+  <div class="zh"><span><span class="zt">Day 30 · Juz 30</span><span class="rg">An-Naba' 78:1 → An-Nas 114:6</span></span><span class="cw"><button class="cm" type="button" aria-label="Untick one sitting for Juz 30" hidden>−</button><button class="ct" type="button" aria-label="Tick one sitting for Juz 30">0/5</button></span></div>
   <div class="sit"><button type="button" data-k="1" aria-label="Read the Subuh sitting">Subuh</button><button type="button" data-k="2" aria-label="Read the Zohor sitting">Zohor</button><button type="button" data-k="3" aria-label="Read the Asar sitting">Asar</button><button type="button" data-k="4" aria-label="Read the Maghrib sitting">Maghrib</button><button type="button" data-k="5" aria-label="Read the Isyak sitting">Isyak</button></div>
   <div class="rw"><button class="rd" type="button" aria-expanded="false">Read Juz 30 here</button><span class="pg">Pages 582–604</span></div>
   <div class="rdr" hidden></div>
@@ -552,7 +555,7 @@ function next(){for(var i=0;i<zs.length;i++)if((st[i]||0)<5)return i;return -1}
 function paint(){
  var done=0,nx=next();
  zs.forEach(function(z,i){var c=st[i]||0;
-  z.querySelector('.ct').textContent=(c>=5?'✓ ':'')+c+'/5';z.classList.toggle('full',c>=5);z.classList.toggle('today',i===nx);
+  z.querySelector('.ct').textContent=(c>=5?'✓ ':'')+c+'/5';z.querySelector('.cm').hidden=!c;z.classList.toggle('full',c>=5);z.classList.toggle('today',i===nx);
   z.querySelectorAll('.sit button').forEach(function(s,k){s.classList.toggle('on',k<c)});
   z.querySelectorAll('.sb').forEach(function(b){var k=+b.dataset.k,on=k<=c;b.classList.toggle('on',on);b.textContent=on?'✓ '+SIT[k-1]+' sitting done'+(k<5?' · Next ›':''):'Done reading for '+SIT[k-1]+' · tick it'});if(c>=5)done++;});
  document.getElementById('st').innerHTML='Juz <b>'+done+'</b> of 30 done';
@@ -591,13 +594,15 @@ function cont(done,sum){
  document.querySelectorAll('#cal button').forEach(function(b,i){b.classList.toggle('td',d!==null&&i===d-1)});
  var intro=document.getElementById('intro');if((sum>0||last)&&!intro.dataset.k){intro.open=false;intro.dataset.k=1}}
 var T=document.getElementById('toast'),tt=document.getElementById('tt'),tu=document.getElementById('tu'),tmr=null,undo=null;
-function toast(msg,u){tt.textContent=msg;undo=u;tu.hidden=!u;T.classList.add('on');clearTimeout(tmr);tmr=setTimeout(function(){T.classList.remove('on');undo=null},6000)}
-tu.onclick=function(){if(undo){undo();undo=null}T.classList.remove('on')};
-function setc(i,v,msg){var old=st[i]||0;st[i]=v;save();paint();if(navigator.vibrate)try{navigator.vibrate(v>=5?30:8)}catch(e){}
- toast(msg,function(){st[i]=old;save();paint();toast('Undone',null)})}
+var H=[];function toast(msg,u){tt.textContent=msg;undo=u;tu.hidden=!u;T.classList.add('on');clearTimeout(tmr);tmr=setTimeout(function(){T.classList.remove('on');undo=null},8000)}
+function uback(){var h=H.pop();if(!h)return;st[h.i]=h.o;save();paint();var m='Undone · Juz '+(h.i+1)+' back to '+h.o+'/5';tu.textContent='Undo';toast(m,H.length?uback:null)}
+tu.onclick=function(){var u=undo;undo=null;T.classList.remove('on');if(u)u()};
+function setc(i,v,msg){var old=st[i]||0;if(old===v)return;H.push({i:i,o:old});if(H.length>30)H.shift();st[i]=v;save();paint();if(navigator.vibrate)try{navigator.vibrate(v>=5?30:8)}catch(e){}
+ tu.textContent='Undo';toast(msg,uback)}
 zs.forEach(function(z,i){z.querySelector('.ct').onclick=function(){var c=st[i]||0;
- if(c>=5){toast('Juz '+(i+1)+' is done ✓',function(){st[i]=4;save();paint();toast('Isyak sitting unticked for Juz '+(i+1),null)});tu.textContent='Untick last';return}
- tu.textContent='Undo';setc(i,c+1,SIT[c]+' ticked · Juz '+(i+1))}});
+ if(c>=5){toast('Juz '+(i+1)+' is done ✓ Tap − to untick a sitting.',null);return}
+ setc(i,c+1,SIT[c]+' ticked · Juz '+(i+1))};
+ z.querySelector('.cm').onclick=function(){var c=st[i]||0;if(!c)return;setc(i,c-1,SIT[c-1]+' unticked · Juz '+(i+1))}});
 
 var D='٠١٢٣٤٥٦٧٨٩',cache={},pref={ms:0,qs:(matchMedia('(max-width:640px)').matches?28:26),nt:0},LK='ramadan-last',last=null,pos={},PK='ramadan-pos';
 try{pref=Object.assign(pref,JSON.parse(localStorage.getItem('ramadan-reader')||'{}'))}catch(e){}
@@ -633,7 +638,7 @@ function draw(i,box,pi){
  box.querySelector('.x').onclick=function(){toggle(i,false)};
  box.querySelectorAll('.pv').forEach(function(b){b.onclick=function(){draw(i,box,pi-1);top(i)}});
  box.querySelectorAll('.nx').forEach(function(b){b.onclick=function(){draw(i,box,pi+1);top(i)}});
- var sb=box.querySelector('.sb');if(sb)sb.onclick=function(){var kk=+sb.dataset.k;if((st[i]||0)<kk){tu.textContent='Undo';setc(i,kk,SIT[kk-1]+' ticked · Juz '+(i+1))}
+ var sb=box.querySelector('.sb');if(sb)sb.onclick=function(){var kk=+sb.dataset.k;if((st[i]||0)<kk){setc(i,kk,SIT[kk-1]+' ticked · Juz '+(i+1))}
   if(pi<n-1){draw(i,box,pi+1);top(i)}else paint()};
  zs[i].querySelectorAll('.sit button').forEach(function(b){b.classList.toggle('cur',+b.dataset.k===k+1)});
  paint();}
@@ -674,7 +679,7 @@ document.getElementById('go').onclick=function(){document.getElementById('cb').c
 document.getElementById('cb').onclick=function(){var t=target();if(!t)return;if(document.getElementById('t-juz').hidden)tab('juz',1);toggle(t.i,true,null,t.p||undefined)};
 var rd=document.getElementById('rd');try{rd.value=localStorage.getItem(DK)||''}catch(e){}
 rd.onchange=function(){try{if(rd.value)localStorage.setItem(DK,rd.value);else localStorage.removeItem(DK)}catch(e){}paint()};
-var rs=document.getElementById('rs'),arm=0;rs.onclick=function(){if(!arm){arm=1;rs.textContent='Tap again to clear all';setTimeout(function(){arm=0;rs.textContent='Reset'},4000);return}arm=0;rs.textContent='Reset';st={};last=null;pos={};sp();save();paint();};
+var rs=document.getElementById('rs'),arm=0;rs.onclick=function(){if(!arm){arm=1;rs.textContent='Tap again to clear all';setTimeout(function(){arm=0;rs.textContent='Reset'},4000);return}arm=0;rs.textContent='Reset';st={};last=null;pos={};H=[];sp();save();paint();};
 paint();
 })();
 </script>
