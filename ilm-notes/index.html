@@ -35,6 +35,8 @@ h1 em{font-style:italic;font-weight:400;color:var(--accent)}
 .cats a:hover i,.cats a.on i{background:#fff}
 .cats a:hover b,.cats a.on b{background:#fff;color:var(--c)}
 .cats a:active{transform:translateY(1px)}
+.cats .nx{display:none}
+.dots{display:none}
 .cats a.kid{background:var(--night);color:#F8EFD8;border-color:var(--night)}
 .cats a.kid b{background:var(--sun);color:var(--night)}
 .cats a.kid.on,.cats a.kid:hover{background:#2C3270;border-color:var(--sun)}
@@ -119,8 +121,20 @@ footer .ar{font:400 22px/1.9 Amiri,serif;color:var(--ink);direction:rtl;margin-b
  .kgrid{grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-right:-16px;padding-right:16px;scrollbar-width:none}
  .kgrid>*{scroll-snap-align:start}
  .kgrid .kart{min-height:120px}
- .cats .wrap{gap:5px}
- .cats a{flex:1 1 auto;padding:7px 4px;font-size:11.5px;gap:5px;min-width:0}
+ .cats .wrap{gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scroll-padding-left:16px}
+ .cats .wrap::-webkit-scrollbar{display:none}
+ .cats .nx{position:absolute;top:0;bottom:1px;width:58px;border:0;padding:0 8px;cursor:pointer;align-items:center;background:none;transition:opacity .25s;-webkit-tap-highlight-color:transparent}
+ .cats.can .nx{display:flex}
+ .dots{display:flex;justify-content:center;gap:7px;margin:2px 0 14px}
+ .dots button{width:7px;height:7px;padding:0;border:0;border-radius:99px;background:var(--line);cursor:pointer;transition:width .25s,background .25s}
+ .dots button.on{width:20px;background:var(--accent)}
+ .cats .nx.r{right:0;justify-content:flex-end;background:linear-gradient(90deg,rgba(246,241,231,0),rgba(246,241,231,.97) 60%)}
+ .cats .nx.l{left:0;justify-content:flex-start;background:linear-gradient(270deg,rgba(246,241,231,0),rgba(246,241,231,.97) 60%)}
+ .cats .nx span{width:28px;height:28px;border-radius:50%;background:#fff;border:1.5px solid var(--line);box-shadow:0 2px 6px rgba(30,42,35,.15);display:grid;place-items:center;font:800 17px/1 Mulish;color:var(--accent)}
+ .cats .nx.r span{animation:nudge 1.4s ease-in-out 3 .6s}
+ @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+ .cats.end .nx.r,.cats.start .nx.l{opacity:0;pointer-events:none}
+ .cats a{flex:none;padding:7px 12px;font-size:12.5px;gap:6px;scroll-snap-align:start}
  .cats a b,.cats .lg{display:none}
 }
 .swipe{display:none;font:700 11px Mulish;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:-4px 0 8px}
@@ -145,7 +159,7 @@ footer .ar{font:400 22px/1.9 Amiri,serif;color:var(--ink);direction:rtl;margin-b
   <a href="#zikir" style="--c:var(--c-zik)"><i></i>Zikir<span class="lg">&amp; Doa</span> <b>2</b></a>
   <a href="#kids" class="kid" style="--c:var(--sun)"><i></i>For Kids <b>4</b></a>
   <a href="references/" style="--c:var(--muted)"><i></i>References</a>
-</div></nav>
+</div><button class="nx l" type="button" aria-label="Scroll tabs left"><span>‹</span></button><button class="nx r" type="button" aria-label="More tabs"><span>›</span></button></nav>
 
 <div class="wrap">
   <section id="tadabbur">
@@ -432,8 +446,13 @@ footer .ar{font:400 22px/1.9 Amiri,serif;color:var(--ink);direction:rtl;margin-b
 </div>
 <script>
 (()=>{const L=[...document.querySelectorAll('.cats a')],m=new Map(L.map(a=>[a.getAttribute('href').slice(1),a]));
-const o=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));const a=m.get(e.target.id);a&&a.classList.add('on')}})},{rootMargin:'-45% 0px -50% 0px'});
-m.forEach((a,id)=>{const el=document.getElementById(id);el&&o.observe(el)})})();
+const o=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));const a=m.get(e.target.id);a&&(a.classList.add('on'),a.parentNode.scrollWidth>a.parentNode.clientWidth&&a.parentNode.scrollTo({left:Math.max(0,a.offsetLeft-a.parentNode.offsetLeft-16),behavior:'smooth'}))}})},{rootMargin:'-45% 0px -50% 0px'});
+m.forEach((a,id)=>{const el=document.getElementById(id);el&&o.observe(el)});
+const W=document.querySelector('.cats .wrap'),C=W.parentNode,u=()=>{C.classList.toggle('can',W.scrollWidth>W.clientWidth+4);C.classList.toggle('start',W.scrollLeft<=4);C.classList.toggle('end',W.scrollLeft+W.clientWidth>=W.scrollWidth-4)};
+W.addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();
+C.querySelector('.nx.r').onclick=()=>W.scrollBy({left:W.clientWidth*.6,behavior:'smooth'});C.querySelector('.nx.l').onclick=()=>W.scrollBy({left:-W.clientWidth*.6,behavior:'smooth'});
+document.querySelectorAll('.grid,.kgrid').forEach(g=>{const it=[...g.children];if(it.length<2)return;const d=document.createElement('div');d.className='dots';d.setAttribute('aria-hidden','true');it.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.tabIndex=-1;b.onclick=()=>g.scrollTo({left:c.offsetLeft-g.offsetLeft,behavior:'smooth'});d.appendChild(b)});g.after(d);const f=()=>{if(g.scrollWidth<=g.clientWidth+4){d.style.display='none';return}d.style.display='';const x=g.scrollLeft;let k=0,bd=1e9;it.forEach((c,i)=>{const v=Math.abs(c.offsetLeft-g.offsetLeft-x);if(v<bd){bd=v;k=i}});if(g.scrollLeft+g.clientWidth>=g.scrollWidth-4)k=it.length-1;[...d.children].forEach((b,i)=>b.classList.toggle('on',i===k))};g.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()});
+if(C.classList.contains('can')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){let s=0;try{s=sessionStorage.getItem('tabs-hint')}catch(e){}if(!s){setTimeout(()=>{W.scrollTo({left:60,behavior:'smooth'});setTimeout(()=>W.scrollTo({left:0,behavior:'smooth'}),700)},900);try{sessionStorage.setItem('tabs-hint',1)}catch(e){}}}})();
 </script>
 <!-- Visitor analytics (GoatCounter, cookie-free) -->
 <script data-goatcounter="https://wsbshakina.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
