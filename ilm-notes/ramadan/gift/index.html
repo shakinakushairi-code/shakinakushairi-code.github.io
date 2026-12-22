@@ -23,7 +23,7 @@ body{min-height:100vh;min-height:100svh;color:var(--ink);font:400 16px/1.6 Mulis
 @keyframes tw{0%,100%{opacity:.18}50%{opacity:.85}}
 
 /* string lights */
-.lights{position:fixed;top:0;left:0;right:0;height:96px;z-index:3;pointer-events:none}
+.lights{position:absolute;top:0;left:0;right:0;height:96px;z-index:3;pointer-events:none}
 .lights svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .bulb{position:absolute;width:10px;height:16px;margin-left:-5px;transform-origin:50% 0}
 .bulb:before{content:"";position:absolute;top:0;left:2.5px;width:5px;height:4px;border-radius:1px;background:#3B3A52}
@@ -87,6 +87,45 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
 .lk{margin-top:14px;font:400 12px/1.45 Mulish,sans-serif;color:#8E8A78;word-break:break-all;text-align:center}
 .ok{text-align:center;color:var(--gold);font:600 13.5px Mulish,sans-serif;margin-top:6px;min-height:1.3em}
 .fyi{font:italic 400 14px/1.5 Fraunces,Georgia,serif;color:rgba(251,246,236,.7);margin:20px 12px 0;text-align:center}
+/* sealed envelope (receiver arrives here first) */
+.envw{display:none;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 170px);perspective:1100px;transition:opacity .5s ease,transform .5s ease}
+body.sealed .envw{display:flex}
+body.sealed #rcv .stage,body.sealed #rcv .again,body.sealed #rcv .me,body.sealed .home{display:none}
+.envw.out{opacity:0;transform:translateY(26px) scale(.94)}
+.efor{text-align:center;color:#FBF6EC;margin-bottom:26px;animation:rise .9s cubic-bezier(.2,.7,.2,1) both .1s}
+.efor .k{font:700 10.5px Mulish,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
+.efor .n{font:italic 400 clamp(30px,9vw,38px)/1.15 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144;margin-top:6px;word-break:break-word}
+.efor .f{font:400 14px Mulish,sans-serif;color:rgba(251,246,236,.72);margin-top:4px}
+.efor .f b{color:#FBF6EC;font-weight:700}
+.env{position:relative;width:min(84vw,350px);aspect-ratio:3/2;cursor:pointer;animation:float 5s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+@keyframes float{0%,100%{transform:translateY(0) rotateX(8deg) rotate(-1.2deg)}50%{transform:translateY(-9px) rotateX(3deg) rotate(1deg)}}
+.env .eb{position:absolute;inset:0;border-radius:9px;background:linear-gradient(180deg,#E6D7B8,#D9C59F);box-shadow:0 34px 50px -20px rgba(0,0,0,.7),0 12px 22px -12px rgba(0,0,0,.5);z-index:1}
+.env .pk{position:absolute;left:9%;right:9%;top:7%;height:88%;border-radius:50% 50% 6px 6px/36% 36% 6px 6px;background:linear-gradient(180deg,#FBF6EC,#F4EBDA);box-shadow:0 -2px 10px rgba(0,0,0,.08);z-index:2;text-align:center;padding-top:16px;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.env .pk:before{content:"";position:absolute;inset:6px;border:1px solid var(--line);border-radius:50% 50% 4px 4px/36% 36% 4px 4px}
+.env .pk .cm{width:26px;height:26px;margin:0 auto 2px}
+.env .pk p{font:700 22px/1.2 "Aref Ruqaa",Amiri,serif;color:var(--gold);direction:rtl}
+.env .ef{position:absolute;inset:0;z-index:3;border-radius:9px;overflow:hidden;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);background:linear-gradient(170deg,#F8EFDD 0%,#EFE2C6 100%)}
+.env .ef svg{position:absolute;inset:0;width:100%;height:100%}
+.env .fl{position:absolute;left:0;right:0;top:0;height:56%;z-index:4;transform-origin:50% 0;transform-style:preserve-3d;transform:perspective(900px) rotateX(0);transition:transform .75s cubic-bezier(.45,.05,.25,1)}
+.env .fl i{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.env .fl .ff{background:linear-gradient(180deg,#F5EBD7 0%,#EADBBD 100%)}
+.env .fl .ff:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,rgba(120,90,40,.12))}
+.env .fl .fb{transform:rotateX(180deg);background:radial-gradient(circle,rgba(217,182,111,.55) 1px,transparent 1.5px) 0 0/12px 12px,linear-gradient(180deg,#1D2150,#2A2E66)}
+.seal{position:absolute;left:50%;top:56%;width:76px;height:76px;margin:-38px 0 0 -38px;z-index:6;border:0;padding:0;background:none;cursor:pointer;transition:transform .25s ease,opacity .35s ease;filter:drop-shadow(0 4px 6px rgba(60,10,14,.45))}
+.seal svg{width:100%;height:100%;display:block}
+.seal:before{content:"";position:absolute;inset:-10px;border-radius:50%;border:1.5px solid rgba(255,226,163,.7);animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(.8);opacity:.9}100%{transform:scale(1.45);opacity:0}}
+.env:hover .seal{transform:scale(1.05)}
+.ehint{margin-top:30px;font:600 13px Mulish,sans-serif;letter-spacing:.06em;color:rgba(251,246,236,.8);animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+.env.s1{animation:none;transform:rotateX(0)}
+.env.s1 .seal{transform:scale(1.2);opacity:0}
+.env.s1 .seal:before{display:none}
+.env.s2 .fl{transform:perspective(900px) rotateX(180deg)}
+.env.s3 .fl{z-index:0}
+.env.s3 .pk{transform:translateY(-58%)}
+.bp{position:absolute;left:50%;top:56%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#FFE2A3;box-shadow:0 0 8px 2px rgba(255,226,163,.9);z-index:7;pointer-events:none;animation:burst .9s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
 .me{margin:34px 14px 0;padding-top:20px;border-top:1px solid rgba(255,226,163,.22);text-align:center;font:italic 400 14.5px/1.6 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 24;color:rgba(251,246,236,.78)}
 .me .mel{font:700 10px Mulish,sans-serif;font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px}
 .me .mes{font:400 13px Mulish,sans-serif;font-style:normal;letter-spacing:.06em;color:var(--warm);margin-top:8px}
@@ -99,6 +138,17 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
 <main class="wrap">
 
 <section id="rcv" hidden>
+<div class="envw" id="envw">
+ <div class="efor"><p class="k">A Ramadan gift for</p><p class="n" id="eto"></p><p class="f" id="efrom"></p></div>
+ <div class="env" id="env">
+  <div class="eb"></div>
+  <div class="pk"><svg class="cm" viewBox="0 0 100 100" aria-hidden="true"><circle cx="47" cy="53" r="37" fill="url(#fg)" mask="url(#mm)"/><path d="M80 22l2.2 5.3 5.3 2.2-5.3 2.2L80 37l-2.2-5.3-5.3-2.2 5.3-2.2z" fill="url(#fg)"/></svg><p>رمضان كريم</p></div>
+  <div class="ef"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200L150 112L300 200" fill="none" stroke="rgba(140,105,50,.22)" stroke-width="1.2"/></svg></div>
+  <div class="fl"><i class="ff"></i><i class="fb"></i></div>
+  <button class="seal" id="seal" type="button" aria-label="Open your gift" data-goatcounter-click="gift-seal-opened" data-goatcounter-title="Gift: seal opened"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="wx" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#B8434A"/><stop offset=".55" stop-color="#8C2630"/><stop offset="1" stop-color="#5E141C"/></radialGradient></defs><path d="M50 3c6 0 9 4 14 5s10-1 13 3 2 9 5 13 8 6 8 12-4 8-4 14 4 9 2 14-8 5-10 9-1 10-6 13-9-1-14 1-8 6-13 6-9-4-14-5-10 1-13-3-2-9-5-13-8-6-8-12 4-8 4-14-4-9-2-14 8-5 10-9 1-10 6-13 9 1 14-1 8-6 13-6z" fill="url(#wx)"/><circle cx="50" cy="50" r="30" fill="none" stroke="#5E141C" stroke-width="2.5" opacity=".7"/><circle cx="50" cy="50" r="27" fill="none" stroke="#C8636A" stroke-width="1" opacity=".55"/><g transform="translate(50 50)"><circle cx="-3" cy="2" r="15" fill="#E7C47C" mask="url(#sm)"/><path d="M11-12l1.4 3.4 3.4 1.4-3.4 1.4L11-2.4 9.6-5.8 6.2-7.2l3.4-1.4z" fill="#E7C47C"/></g><mask id="sm"><rect x="-50" y="-50" width="100" height="100" fill="#fff"/><circle cx="5" cy="-4" r="13" fill="#000"/></mask></svg></button>
+ </div>
+ <p class="ehint">Tap the seal to open</p>
+</div>
 <div class="stage">
  <span class="gl" style="top:-8px;left:6%;--s:16px;--d:3.8s"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0C10.8 6 14 9.2 20 10 14 10.8 10.8 14 10 20 9.2 14 6 10.8 0 10 6 9.2 9.2 6 10 0z" fill="currentColor"/></svg></span>
  <span class="gl" style="top:70px;right:-4px;--s:11px;--d:4.4s;--w:-1.6s"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0C10.8 6 14 9.2 20 10 14 10.8 10.8 14 10 20 9.2 14 6 10.8 0 10 6 9.2 9.2 6 10 0z" fill="currentColor"/></svg></span>
@@ -180,6 +230,19 @@ if(to||fr){document.getElementById('rcv').hidden=false;
  var f=document.getElementById('rfrom');if(fr){f.textContent='With love from ';var b=document.createElement('b');b.textContent=fr;f.appendChild(b)}
  if(m){var e=document.getElementById('rmsg');e.textContent='“'+m+'”';e.hidden=false}
  document.title='A Ramadan gift'+(to?' for '+to:'');
+ document.getElementById('eto').textContent=to||'you';
+ var ef=document.getElementById('efrom');if(fr){ef.textContent='from ';var eb=document.createElement('b');eb.textContent=fr;ef.appendChild(eb)}
+ var rm=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+ if(!rm){document.body.classList.add('sealed');scrollTo(0,0);
+  var env=document.getElementById('env'),ew=document.getElementById('envw'),busy=false;
+  var open=function(){if(busy)return;busy=true;env.classList.add('s1');
+   for(var k=0;k<16;k++){var bp=document.createElement('span');bp.className='bp';var an=Math.PI*2*k/16+Math.random()*.3,ds=60+Math.random()*70;bp.style.setProperty('--dx',(Math.cos(an)*ds).toFixed(1)+'px');bp.style.setProperty('--dy',(Math.sin(an)*ds).toFixed(1)+'px');env.appendChild(bp)}
+   setTimeout(function(){env.classList.add('s2')},260);
+   setTimeout(function(){env.classList.add('s3')},700);
+   setTimeout(function(){ew.classList.add('out')},1650);
+   setTimeout(function(){document.body.classList.remove('sealed');scrollTo(0,0)},2100)};
+  env.addEventListener('click',open);
+ }
 }else{document.getElementById('mkr').hidden=false;
  var fto=document.getElementById('fto'),ffr=document.getElementById('ffrom'),fm=document.getElementById('fmsg'),lk=document.getElementById('flk'),ok=document.getElementById('fok'),wa=document.getElementById('bwa'),pv=document.getElementById('bpv');
  try{ffr.value=localStorage.getItem('gift-from')||''}catch(e){}
