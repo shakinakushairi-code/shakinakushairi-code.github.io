@@ -570,11 +570,12 @@ var lastPct=null;function prog(pct,done){var pg=Math.round(readPages());document
  var m=pct>=100?'Khatam! Alhamdulillah, may Allah accept it.':pct>=75?'Three quarters done. The last stretch is the best of Ramadan.':pct>=50?'Halfway through the Quran. Alhamdulillah!':pct>=25?'A quarter of the Quran done. Keep going.':pct>0?'A good start. Small and steady.':'Every page counts. Bismillah.';document.getElementById('pm').textContent=m;
  var mk=[25,50,75,100];if(lastPct!==null)for(var q=0;q<mk.length;q++)if(lastPct<mk[q]&&pct>=mk[q]){var e=document.getElementById('prg');e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop');}
  lastPct=pct}
+var PR0=[1, 22, 42, 62, 82, 102, 121, 142, 162, 182, 201, 222, 242, 262, 282, 302, 322, 342, 362, 382, 402, 422, 442, 462, 482, 502, 522, 542, 562, 582],PR1=[21, 41, 62, 81, 101, 121, 141, 161, 181, 201, 221, 241, 261, 281, 301, 321, 341, 361, 381, 401, 421, 441, 461, 481, 502, 521, 541, 561, 581, 604];function spg(i,c){var n=PR1[i]-PR0[i]+1,b=Math.floor(n/5),r=n%5,o=0;for(var k=0;k<c&&k<5;k++)o+=b+(k<r?1:0);return PR0[i]+o}
 function cont(done,sum){
  var cb=document.getElementById('cb'),cl=document.getElementById('cl'),cs=document.getElementById('cs'),dy=document.getElementById('dy'),t=target();
  cb.classList.toggle('kh',!t);
  if(!t){cl.textContent='Khatam, alhamdulillah ✓';cs.textContent='May Allah accept it from us';}
- else{var started=sum>0||last;cl.textContent=started?'Continue reading':'Start reading';cs.textContent='Juz '+(t.i+1)+' · page '+(t.p||SP[t.i])+(st[t.i]?' · '+SIT[Math.min(st[t.i],4)]+' next':'');}
+ else{var started=sum>0||last;cl.textContent=started?'Continue reading':'Start reading';cs.textContent='Juz '+(t.i+1)+' · page '+(t.p||spg(t.i,st[t.i]||0))+(st[t.i]?' · '+SIT[Math.min(st[t.i],4)]+' next':'');}
  var d=sday(),h='';
  if(d!==null){
   if(d<1)h='Ramadan starts in '+(1-d)+' day'+(1-d===1?'':'s')+'. Your Day 1 is Juz 1.';
