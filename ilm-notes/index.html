@@ -136,9 +136,25 @@ footer .ar{font:400 22px/1.9 Amiri,serif;color:var(--ink);direction:rtl;margin-b
  .cats.end .nx.r,.cats.start .nx.l{opacity:0;pointer-events:none}
  .cats a{flex:none;padding:7px 12px;font-size:12.5px;gap:6px;scroll-snap-align:start}
  .cats a b,.cats .lg{display:none}
+ .cats a.rmd{gap:5px}
 }
 .swipe{display:none;font:700 11px Mulish;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:-4px 0 8px}
 @media(max-width:719px){.swipe{display:block}}
+.cats a.rmd{background:linear-gradient(135deg,var(--night),var(--night2));color:#F8EFD8;border-color:var(--sun)}
+.cats a.rmd .mo{color:var(--sun);font-size:14px;line-height:1}
+.cats a.rmd:hover{background:#2C3270;color:#fff}
+.feat{display:flex;align-items:center;gap:16px;margin:22px 0 4px;padding:16px 18px;border-radius:18px;text-decoration:none;color:#F8EFD8;background:radial-gradient(120% 140% at 85% 120%,#6B5A9A 0%,transparent 55%),linear-gradient(135deg,var(--night) 0%,var(--night2) 100%);border:1px solid color-mix(in srgb,var(--sun) 55%,transparent);box-shadow:0 6px 20px rgba(27,31,74,.18);position:relative;overflow:hidden}
+.feat svg{flex:none;width:46px;height:46px;filter:drop-shadow(0 0 10px rgba(242,181,68,.45))}
+.feat .ft{flex:1;min-width:0}
+.feat .fk{font:800 10.5px Mulish;letter-spacing:.18em;text-transform:uppercase;color:var(--sun)}
+.feat .fh{font:600 20px/1.2 Fraunces,serif;margin:2px 0 3px}
+.feat .fh em{font-weight:400;color:#F3D9A4}
+.feat .fd{font:400 13.5px/1.45 Mulish;color:rgba(248,239,216,.82)}
+.feat .fg{flex:none;font:800 13px Mulish;background:linear-gradient(135deg,#F7DFA8,var(--sun));color:var(--night);padding:9px 16px;border-radius:999px;white-space:nowrap}
+.feat:hover .fg{filter:brightness(1.06)}
+.feat::after{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff8 50%,transparent),radial-gradient(1px 1px at 62% 18%,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 40% 75%,#fff5 50%,transparent),radial-gradient(1px 1px at 78% 60%,#fff7 50%,transparent);pointer-events:none}
+@media(max-width:719px){.feat{gap:12px;padding:13px 14px;margin-top:16px}.feat svg{width:38px;height:38px}.feat .fh{font-size:17px}.feat .fd{font-size:12.5px}.feat .fg{padding:8px 12px;font-size:12px}}
+@media(max-width:420px){.feat .fd{display:none}}
 </style>
 </head>
 <body>
@@ -150,9 +166,15 @@ footer .ar{font:400 22px/1.9 Amiri,serif;color:var(--ink);direction:rtl;margin-b
     <p class="lead">My personal notes from the 'ilm classes I attend — shared in case they benefit you too.</p>
     <p class="vf">Ayat &amp; hadith disemak: quran.com · sunnah.com · dorar.net</p>
   </header>
+  <a class="feat" href="ramadan/">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="fmg" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#FFF4D6"/><stop offset="1" stop-color="#E9C98C"/></radialGradient><mask id="fmm"><rect width="100" height="100" fill="#fff"/><circle cx="64" cy="40" r="36" fill="#000"/></mask></defs><circle cx="48" cy="52" r="40" fill="url(#fmg)" mask="url(#fmm)"/><path d="M80 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFF4D6"/></svg>
+    <span class="ft"><span class="fk">New · Ramadan</span><span class="fh">Ramadan <em>with the Quran</em></span><span class="fd">One juz a day, with a tadabbur from my notes and the sahih duas.</span></span>
+    <span class="fg">Open ›</span>
+  </a>
 </div>
 
 <nav class="cats" aria-label="Categories"><div class="wrap">
+  <a href="ramadan/" class="rmd" style="--c:var(--sun)"><span class="mo">☾</span>Ramadan</a>
   <a href="#tadabbur" style="--c:var(--c-tad)"><i></i>Tadabbur<span class="lg">Al-Quran</span> <b>19</b></a>
   <a href="#sirah" style="--c:var(--c-sir)"><i></i>Sirah<span class="lg">Nabi ﷺ</span> <b>3</b></a>
   <a href="#asmaul-husna" style="--c:var(--c-asm)"><i></i>Asmaul Husna <b>1</b></a>
