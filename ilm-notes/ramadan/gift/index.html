@@ -87,6 +87,9 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
 .lk{margin-top:14px;font:400 12px/1.45 Mulish,sans-serif;color:#8E8A78;word-break:break-all;text-align:center}
 .ok{text-align:center;color:var(--gold);font:600 13.5px Mulish,sans-serif;margin-top:6px;min-height:1.3em}
 .fyi{font:italic 400 14px/1.5 Fraunces,Georgia,serif;color:rgba(251,246,236,.7);margin:20px 12px 0;text-align:center}
+.me{margin:34px 14px 0;padding-top:20px;border-top:1px solid rgba(255,226,163,.22);text-align:center;font:italic 400 14.5px/1.6 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 24;color:rgba(251,246,236,.78)}
+.me .mel{font:700 10px Mulish,sans-serif;font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px}
+.me .mes{font:400 13px Mulish,sans-serif;font-style:normal;letter-spacing:.06em;color:var(--warm);margin-top:8px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}.gl{display:none}}
 </style></head><body>
@@ -112,7 +115,7 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
   <p class="by" id="rfrom">Someone sent you a gift for Ramadan</p>
   <p class="note" id="rmsg" hidden></p>
   <div class="trio"><div><b>30</b><span>days with<br>the Quran</span></div><div><b>1 juz</b><span>a day,<br>page by page</span></div><div><b>Sahih</b><span>duas &amp;<br>tadabbur</span></div></div>
-  <a class="open" href="../">Open my gift <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="open" href="../" data-goatcounter-click="gift-opened-ramadan-page" data-goatcounter-title="Gift: tapped Open my gift">Open my gift <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   <div class="hd">
    <div class="dv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 4.2 4.8-1.1-1.1 4.8 4.2 2.6-4.2 2.6 1.1 4.8-4.8-1.1L12 22.5l-2.6-4.2-4.8 1.1 1.1-4.8L1.5 12l4.2-2.6-1.1-4.8 4.8 1.1z" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg></div>
    <p class="ar">مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ</p>
@@ -122,6 +125,7 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
  </div>
 </div>
 <a class="again" href="./">Send this gift to someone too</a>
+<aside class="me"><p class="mel">A note from the one who made this</p><p>Assalamualaikum. I made this page as a small Ramadan gift for anyone who wants to spend the month with the Quran. It is free and not for sale, made sincerely and only hoping for Allah’s reward. If it benefits you, please remember me and my family in your du’a.</p><p class="mes">Shakina (SK)</p></aside>
 </section>
 
 <section id="mkr" class="mk" hidden>
@@ -140,13 +144,14 @@ textarea{min-height:64px;resize:vertical;line-height:1.45}
    <label for="ffrom">From</label><input id="ffrom" maxlength="40" autocomplete="off" placeholder="Your name">
    <label for="fmsg">A little note</label><textarea id="fmsg" maxlength="140" placeholder="Optional, e.g. Jom khatam sama-sama"></textarea>
    <div class="cnt" id="fcnt">0/140</div>
-   <div class="btns"><a class="btn wa" id="bwa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn" id="bpv" href="#">See their card</a><button class="btn" type="button" id="bcp">Copy link</button></div>
+   <div class="btns"><a class="btn wa" id="bwa" data-goatcounter-click="gift-sent-whatsapp" data-goatcounter-title="Gift: sent on WhatsApp" href="#" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn" id="bpv" href="#">See their card</a><button class="btn" type="button" id="bcp" data-goatcounter-click="gift-link-copied" data-goatcounter-title="Gift: link copied">Copy link</button></div>
    <div class="lk" id="flk"></div>
    <div class="ok" id="fok"></div>
   </div>
  </div>
 </div>
 <p class="fyi">Names live only inside the link. Nothing is stored, and each person's reading stays on their own phone.</p>
+<aside class="me"><p class="mel">A note from the one who made this</p><p>Assalamualaikum. I made this page as a small Ramadan gift for anyone who wants to spend the month with the Quran. It is free and not for sale, made sincerely and only hoping for Allah’s reward. If it benefits you, please remember me and my family in your du’a.</p><p class="mes">Shakina (SK)</p></aside>
 </section>
 <a class="home" href="../../">Ilm Class Notes</a>
 </main>
@@ -188,5 +193,5 @@ if(to||fr){document.getElementById('rcv').hidden=false;
 }
 })();
 </script>
-<!-- Visitor analytics (GoatCounter, cookie-free) --><script data-goatcounter="https://wsbshakina.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- Visitor analytics (GoatCounter, cookie-free). Names in the link are never sent: path and title are fixed. --><script>(function(){var r=/[?&](to|from)=/.test(location.search);window.goatcounter={path:function(){return location.pathname+(r?"received":"")},title:function(){return r?"Gift card opened":"Gift maker"}}})()</script><script data-goatcounter="https://wsbshakina.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
