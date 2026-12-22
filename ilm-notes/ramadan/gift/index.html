@@ -25,10 +25,10 @@ body{min-height:100vh;min-height:100svh;color:var(--ink);font:400 16px/1.6 Mulis
 /* string lights */
 .lights{position:fixed;top:0;left:0;right:0;height:96px;z-index:3;pointer-events:none}
 .lights svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.bulb{position:absolute;width:9px;height:14px;margin-left:-4.5px;transform-origin:50% 0}
-.bulb:before{content:"";position:absolute;top:0;left:2px;width:5px;height:4px;border-radius:1px;background:#3B3A52}
-.bulb i{position:absolute;top:3px;left:0;width:9px;height:11px;border-radius:45% 45% 50% 50%/40% 40% 60% 60%;background:radial-gradient(circle at 45% 35%,#FFFBEA 0 25%,var(--c,#FFD98A) 60%,#E9A94F 100%);box-shadow:0 0 6px 2px var(--g,rgba(255,214,140,.75)),0 0 18px 6px var(--g2,rgba(255,196,110,.35));animation:blink var(--d,4s) ease-in-out infinite;animation-delay:var(--w,0s)}
-@keyframes blink{0%,100%{opacity:1;filter:brightness(1)}42%{opacity:1}50%{opacity:.28;filter:brightness(.6);box-shadow:none}58%{opacity:1}}
+.bulb{position:absolute;width:10px;height:16px;margin-left:-5px;transform-origin:50% 0}
+.bulb:before{content:"";position:absolute;top:0;left:2.5px;width:5px;height:4px;border-radius:1px;background:#3B3A52}
+.bulb i{position:absolute;top:3px;left:0;width:10px;height:13px;border-radius:45% 45% 50% 50%/40% 40% 60% 60%;background:radial-gradient(circle at 45% 35%,#FFFBEA 0 25%,var(--c,#FFD98A) 60%,#E9A94F 100%);box-shadow:0 0 8px 2px var(--g,rgba(255,214,140,.8)),0 0 24px 8px var(--g2,rgba(255,196,110,.38));animation:blink var(--d,4s) ease-in-out infinite;animation-delay:var(--w,0s)}
+@keyframes blink{0%,62%,100%{opacity:1}70%,76%{opacity:.32}84%{opacity:1}}
 
 /* layout */
 .wrap{position:relative;z-index:2;max-width:440px;margin:0 auto;padding:calc(92px + env(safe-area-inset-top)) 20px 44px}
@@ -157,7 +157,7 @@ var sky=document.getElementById('sky'),n=Math.round(Math.min(55,innerWidth*inner
 for(var i=0;i<n;i++){var s=document.createElement('i');s.className='st';var z=Math.random()<.12?2:Math.random()*1.1+.5;s.style.cssText='width:'+z+'px;height:'+z+'px;left:'+(Math.random()*100)+'%;top:'+(Math.random()*85)+'%;--d:'+(3.5+Math.random()*4)+'s;--w:-'+(Math.random()*7)+'s';sky.appendChild(s)}
 /* string lights: two gentle swags across the top, bulbs hang from the wire and twinkle on and off */
 var L=document.getElementById('lights'),NS='http://www.w3.org/2000/svg',cols=[['#FFD98A','rgba(255,214,140,.75)','rgba(255,196,110,.35)'],['#FFE9B8','rgba(255,236,190,.7)','rgba(255,226,170,.3)'],['#FFC98A','rgba(255,190,120,.7)','rgba(255,170,90,.3)']];
-function draw(){L.innerHTML='';var W=L.clientWidth,sw=W<560?2:3,seg=W/sw,sag=W<560?30:38,top=-4;
+function draw(){L.innerHTML='';var W=L.clientWidth,sw=W<560?2:3,seg=W/sw,sag=W<560?36:44,top=-6;
  var svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 '+W+' 96');var d='';
  for(var k=0;k<sw;k++){var x0=k*seg,x1=x0+seg;d+='M'+x0+' '+top+' Q'+(x0+seg/2)+' '+(top+sag*2)+' '+x1+' '+top+' '}
  var p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#2E2D48');p.setAttribute('stroke-width','1.3');svg.appendChild(p);L.appendChild(svg);
@@ -165,7 +165,7 @@ function draw(){L.innerHTML='';var W=L.clientWidth,sw=W<560?2:3,seg=W/sw,sag=W<5
  for(var k2=0;k2<sw;k2++){var a=k2*seg;for(var j=1;j<per;j++){var t=j/per,x=a+seg*t,y=top+2*sag*2*t*(1-t);
   var b=document.createElement('span');b.className='bulb';var cc=cols[c++%3];
   b.style.cssText='left:'+x+'px;top:'+(y-1)+'px;transform:rotate('+((t-.5)*-14)+'deg)';
-  var g=document.createElement('i');g.style.cssText='--c:'+cc[0]+';--g:'+cc[1]+';--g2:'+cc[2]+';--d:'+(3+Math.random()*3.5).toFixed(2)+'s;--w:-'+(Math.random()*6).toFixed(2)+'s';
+  var g=document.createElement('i');g.style.cssText='--c:'+cc[0]+';--g:'+cc[1]+';--g2:'+cc[2]+';--d:'+(4+Math.random()*5).toFixed(2)+'s;--w:-'+(Math.random()*6).toFixed(2)+'s';
   b.appendChild(g);L.appendChild(b)}}}
 draw();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150)});
 function cl(s,n){return String(s||'').replace(/\s+/g,' ').trim().slice(0,n)}
