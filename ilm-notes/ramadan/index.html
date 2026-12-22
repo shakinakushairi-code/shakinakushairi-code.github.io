@@ -147,6 +147,30 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .gf button{font:700 13px Mulish,sans-serif;border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
 .tip{font:400 13.5px/1.45 Mulish,sans-serif;background:#FAF6EE;border-left:3px solid var(--gold);padding:6px 10px;margin:8px 0 0;border-radius:3px}
 .tip b{color:var(--accent)}
+.cont{margin:0 0 14px}
+.cb{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;border:0;border-radius:12px;background:#3F6B45;color:#fff;padding:14px 18px;cursor:pointer;min-height:64px}
+.cb .cl{font:800 17px Mulish,sans-serif}.cb .cs{font:600 14px Mulish,sans-serif;opacity:.9}
+.cb.kh{background:var(--gold)}
+.dy{font:600 14px/1.45 Mulish,sans-serif;color:var(--ink);margin:8px 2px 0}.dy b{color:var(--accent)}.dy:empty{display:none}
+.intro{margin:0 0 10px}.intro summary{font:700 14px Mulish,sans-serif;color:var(--accent);cursor:pointer;padding:6px 0}
+.sd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font:700 13px Mulish,sans-serif}
+.sd input{font:600 15px Mulish,sans-serif;padding:6px 8px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.sd .fyi{flex-basis:100%;margin:0}
+.cal button.td{box-shadow:inset 0 -4px 0 var(--accent)}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,150%);z-index:30;display:flex;gap:14px;align-items:center;background:#1E2A23;color:#F3ECDF;font:600 14px Mulish,sans-serif;padding:10px 12px 10px 16px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s;max-width:calc(100% - 24px)}
+.toast.on{transform:translate(-50%,0)}
+.toast button{font:800 14px Mulish,sans-serif;background:transparent;border:1.5px solid #F3ECDF;color:#F3ECDF;border-radius:999px;padding:6px 12px;cursor:pointer}
+.rdr.night{background:#121815;border-color:#2b3530}
+.rdr.night .qt,.rdr.night .bs{color:#ECE4D0}.rdr.night .an{color:#E3A97E}
+.rdr.night .pn,.rdr.night .nv .wh{color:#9AA79E}.rdr.night .nv .wh b{color:#ECE4D0}
+.rdr.night .sur{background:#1b231f;border-color:#6b5a3a}.rdr.night .sur .sn{color:#E3A97E}
+.rdr.night .ms{color:#A9B3AB}.rdr.night .qa{border-color:#2b3530}
+.rdr.night .rt{border-color:#2b3530}.rdr.night .rt button{background:#1b231f;color:#ECE4D0;border-color:#33403a}.rdr.night .rt button.on{background:#ECE4D0;color:#121815}
+.rdr.night .nv button{background:#ECE4D0;color:#121815;border-color:#ECE4D0}.rdr.night .nv button:disabled{background:transparent;color:#5d6a62;border-color:#2b3530}
+.rdr.night .sb{background:#1b231f}
+.rdr.night .tb{background:#1b231f;color:#ECE4D0}
+.endt{margin:14px 0 4px}.endt .eh{font:800 11px Mulish,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.sw{font:italic 12px Mulish,sans-serif;color:var(--muted);text-align:center;margin:2px 0 0}
 .gm{font:italic 12.5px Mulish,sans-serif;color:var(--accent)}
 .ld{font:italic 14px Mulish,sans-serif;color:var(--muted);padding:12px 0}
 .tabs{display:flex;gap:6px;margin:0 0 16px;padding:4px;background:var(--card);border-radius:999px}
@@ -169,6 +193,10 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 
 <section class="tab" id="t-juz">
 
+<div class="cont"><button type="button" id="cb" class="cb"><span class="cl" id="cl">Start reading</span><span class="cs" id="cs">Juz 1 · page 1</span></button>
+<p class="dy" id="dy"></p></div>
+
+<details class="intro" id="intro" open><summary>How this page works</summary>
 <div class="tldr"><div class="tk">In short</div><ul>
   <li><b>30 juz in 30 days.</b> The standard mushaf has 604 pages, so one juz is about <b>20 pages a day</b>.</li>
   <li>Easiest split: <b>4 pages after each solat</b>. Tap <b>Read here</b> to read page by page, or tap <b>Subuh</b>, <b>Zohor</b> and so on to jump straight to that sitting's pages.</li>
@@ -181,14 +209,16 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <p class="ref">Al-Baqarah 2:185</p>
 </div>
 <p class="small">Jibril a.s. met the Prophet ﷺ every night of Ramadan to study the Quran with him (Bukhari 6, Ibn 'Abbas). Ramadan has always been the month of the Quran.</p>
+</details>
 
 <div class="calw"><div class="ch"><b>My 30 days</b><span id="pc">0% of the Quran</span></div>
 <div class="cal" id="cal"><button type="button" data-j="1" aria-label="Day 1, Juz 1">1</button><button type="button" data-j="2" aria-label="Day 2, Juz 2">2</button><button type="button" data-j="3" aria-label="Day 3, Juz 3">3</button><button type="button" data-j="4" aria-label="Day 4, Juz 4">4</button><button type="button" data-j="5" aria-label="Day 5, Juz 5">5</button><button type="button" data-j="6" aria-label="Day 6, Juz 6">6</button><button type="button" data-j="7" aria-label="Day 7, Juz 7">7</button><button type="button" data-j="8" aria-label="Day 8, Juz 8">8</button><button type="button" data-j="9" aria-label="Day 9, Juz 9">9</button><button type="button" data-j="10" aria-label="Day 10, Juz 10">10</button><button type="button" data-j="11" aria-label="Day 11, Juz 11">11</button><button type="button" data-j="12" aria-label="Day 12, Juz 12">12</button><button type="button" data-j="13" aria-label="Day 13, Juz 13">13</button><button type="button" data-j="14" aria-label="Day 14, Juz 14">14</button><button type="button" data-j="15" aria-label="Day 15, Juz 15">15</button><button type="button" data-j="16" aria-label="Day 16, Juz 16">16</button><button type="button" data-j="17" aria-label="Day 17, Juz 17">17</button><button type="button" data-j="18" aria-label="Day 18, Juz 18">18</button><button type="button" data-j="19" aria-label="Day 19, Juz 19">19</button><button type="button" data-j="20" aria-label="Day 20, Juz 20">20</button><button type="button" data-j="21" aria-label="Day 21, Juz 21">21</button><button type="button" data-j="22" aria-label="Day 22, Juz 22">22</button><button type="button" data-j="23" aria-label="Day 23, Juz 23">23</button><button type="button" data-j="24" aria-label="Day 24, Juz 24">24</button><button type="button" data-j="25" aria-label="Day 25, Juz 25">25</button><button type="button" data-j="26" aria-label="Day 26, Juz 26">26</button><button type="button" data-j="27" aria-label="Day 27, Juz 27">27</button><button type="button" data-j="28" aria-label="Day 28, Juz 28">28</button><button type="button" data-j="29" aria-label="Day 29, Juz 29">29</button><button type="button" data-j="30" aria-label="Day 30, Juz 30">30</button></div>
 <p class="fyi">Each day fills up as you tick its sittings. Tap a day to go to its juz.</p>
+<div class="sd"><label for="rd">Ramadan started on</label><input type="date" id="rd"><span class="fyi">Set this once, so the page knows which day it is.</span></div>
 <p class="tip"><b>Tip:</b> your ticks are saved only on this phone, in this browser. Open the page in the same browser each day (Chrome or Safari, not inside Instagram), and not in a private tab, so your progress stays.</p></div>
 
 <div class="bar">
-  <div class="row"><span class="st" id="st">Juz <b>0</b> of 30 done</span><button type="button" id="go">Today's juz</button><button type="button" class="reset" id="rs">Reset</button></div>
+  <div class="row"><span class="st" id="st">Juz <b>0</b> of 30 done</span><button type="button" id="go">Continue</button><button type="button" class="reset" id="rs">Reset</button></div>
   <form class="gf" id="gf" novalidate><label for="gp">Go to page</label><input id="gp" type="number" inputmode="numeric" min="1" max="604" placeholder="1–604"><button type="submit">Go</button><span id="gm" class="gm"></span></form>
   <div class="trk"><i id="tk"></i></div>
 </div>
@@ -444,6 +474,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
   <div class="tb"><span class="tk2">Tadabbur · <a href="https://quran.com/juz/30" target="_blank" rel="noopener">Juz 'Amma</a></span><p>Most of my class notes are in this juz. At-Takathur sums it up: we get distracted by “more” until we reach the grave.</p><p class="fyi">From my notes: <a class="xref" href="../notes/surah-al-fil/">Al-Fil</a> · <a class="xref" href="../notes/surah-quraysh/">Quraysh</a> · <a class="xref" href="../notes/surah-al-maun/">Al-Ma'un</a> · <a class="xref" href="../notes/surah-al-kauthar/">Al-Kauthar</a> · <a class="xref" href="../notes/surah-al-asr/">Al-'Asr</a> · <a class="xref" href="../notes/surah-at-takathur/">At-Takathur</a> · <a class="xref" href="../notes/surah-al-humazah/">Al-Humazah</a> · <a class="xref" href="../notes/surah-al-ikhlas/">Al-Ikhlas</a> · <a class="xref" href="../notes/surah-al-falaq/">Al-Falaq</a> · <a class="xref" href="../notes/surah-an-nas/">An-Nas</a></p></div>
 </div>
 
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="tt"></span><button type="button" id="tu">Undo</button></div>
 <p class="done" hidden id="dn">✓ Alhamdulillah — khatam! May Allah accept it from us.</p>
 </section>
 
@@ -520,13 +551,45 @@ function paint(){
  var sum=0,nx2=next();zs.forEach(function(z,i){sum+=Math.min(st[i]||0,5)});var pct=Math.round(sum/150*100);
  document.getElementById('tk').style.width=pct+'%';document.getElementById('pc').textContent=pct+'% of the Quran';
  document.querySelectorAll('#cal button').forEach(function(b,i){var c=Math.min(st[i]||0,5);b.style.setProperty('--f',(c/5*100)+'%');b.classList.toggle('full',c>=5);b.classList.toggle('nx2',i===nx2);b.textContent=c>=5?'✓':(i+1)});
- document.getElementById('dn').hidden=done<30;}
-zs.forEach(function(z,i){z.querySelector('.ct').onclick=function(){var c=st[i]||0;st[i]=c>=5?0:c+1;save();paint();if(navigator.vibrate)try{navigator.vibrate(c+1>=5?30:8)}catch(e){}}});
+ document.getElementById('dn').hidden=done<30;
+ cont(done,sum);}
+var SP=[1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582],PC=[21,20,20,20,20,19,21,20,20,19,21,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,23],DK='ramadan-start';
+function sday(){var v=null;try{v=localStorage.getItem(DK)}catch(e){}if(!v)return null;var a=v.split('-');var s0=new Date(+a[0],a[1]-1,+a[2]),n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());return Math.round((t-s0)/864e5)+1}
+function readPages(){var r=0;zs.forEach(function(z,i){r+=PC[i]*Math.min(st[i]||0,5)/5});return r}
+function target(){var i;if(last&&(st[last.i]||0)<5)return {i:last.i,p:last.p};i=next();if(i<0)return null;return {i:i,p:null}}
+function cont(done,sum){
+ var cb=document.getElementById('cb'),cl=document.getElementById('cl'),cs=document.getElementById('cs'),dy=document.getElementById('dy'),t=target();
+ cb.classList.toggle('kh',!t);
+ if(!t){cl.textContent='Khatam, alhamdulillah ✓';cs.textContent='May Allah accept it from us';}
+ else{var started=sum>0||last;cl.textContent=started?'Continue reading':'Start reading';cs.textContent='Juz '+(t.i+1)+' · page '+(t.p||SP[t.i])+(st[t.i]?' · '+SIT[Math.min(st[t.i],4)]+' next':'');}
+ var d=sday(),h='';
+ if(d!==null){
+  if(d<1)h='Ramadan starts in '+(1-d)+' day'+(1-d===1?'':'s')+'. Your Day 1 is Juz 1.';
+  else if(d>30)h='Ramadan has ended. You read <b>'+Math.round(sum/150*100)+'%</b> of the Quran this month.';
+  else{var left=Math.max(0,604-readPages()),dl=30-d+1,per=Math.ceil(left/dl),per29=d<=29?Math.ceil(left/(29-d+1)):per,diff=done-(d-1);
+   h='Today is <b>Day '+d+'</b>. ';
+   if(!t)h+='You’ve finished the whole Quran. Alhamdulillah!';
+   else if(diff>=1)h+='You’re '+diff+' juz ahead. Keep the pace that feels right.';
+   else if(diff===0)h+='You’re on track.';
+   else h+='You’re '+(-diff)+' juz behind, and that’s okay. Read about <b>'+per+' pages a day</b> to finish by Day 30'+(per29!==per?' ('+per29+' if Ramadan is 29 days)':'')+'.';}
+ }else h='Set the day Ramadan started (under My 30 days) to see where you are.';
+ dy.innerHTML=h;
+ document.querySelectorAll('#cal button').forEach(function(b,i){b.classList.toggle('td',d!==null&&i===d-1)});
+ var intro=document.getElementById('intro');if((sum>0||last)&&!intro.dataset.k){intro.open=false;intro.dataset.k=1}}
+var T=document.getElementById('toast'),tt=document.getElementById('tt'),tu=document.getElementById('tu'),tmr=null,undo=null;
+function toast(msg,u){tt.textContent=msg;undo=u;tu.hidden=!u;T.classList.add('on');clearTimeout(tmr);tmr=setTimeout(function(){T.classList.remove('on');undo=null},6000)}
+tu.onclick=function(){if(undo){undo();undo=null}T.classList.remove('on')};
+function setc(i,v,msg){var old=st[i]||0;st[i]=v;save();paint();if(navigator.vibrate)try{navigator.vibrate(v>=5?30:8)}catch(e){}
+ toast(msg,function(){st[i]=old;save();paint();toast('Undone',null)})}
+zs.forEach(function(z,i){z.querySelector('.ct').onclick=function(){var c=st[i]||0;
+ if(c>=5){toast('Juz '+(i+1)+' is done ✓',function(){st[i]=4;save();paint();toast('Isyak sitting unticked for Juz '+(i+1),null)});tu.textContent='Untick last';return}
+ tu.textContent='Undo';setc(i,c+1,SIT[c]+' ticked · Juz '+(i+1))}});
 
-var D='٠١٢٣٤٥٦٧٨٩',cache={},pref={ms:0,qs:26},pos={},PK='ramadan-pos';
+var D='٠١٢٣٤٥٦٧٨٩',cache={},pref={ms:0,qs:(matchMedia('(max-width:640px)').matches?28:26),nt:0},LK='ramadan-last',last=null,pos={},PK='ramadan-pos';
 try{pref=Object.assign(pref,JSON.parse(localStorage.getItem('ramadan-reader')||'{}'))}catch(e){}
 try{pos=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
-function sp(){try{localStorage.setItem('ramadan-reader',JSON.stringify(pref));localStorage.setItem(PK,JSON.stringify(pos))}catch(e){}}
+try{last=JSON.parse(localStorage.getItem(LK)||'null')}catch(e){}
+function sp(){try{localStorage.setItem('ramadan-reader',JSON.stringify(pref));localStorage.setItem(PK,JSON.stringify(pos));localStorage.setItem(LK,JSON.stringify(last))}catch(e){}}
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return D[d]})}
 function esc(t){return String(t).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
 function prep(d){var pages=[],cur=null;
@@ -537,8 +600,8 @@ function prep(d){var pages=[],cur=null;
 function sitOf(d,pi){var k=0;for(var x=0;x<5;x++)if(pi>=d.st0[x])k=x;return k}
 function lastOf(d,k){return k<4?d.st0[k+1]-1:d.pages.length-1}
 function draw(i,box,pi){
- var d=cache[i],n=d.pages.length;pi=Math.max(0,Math.min(n-1,pi));pos[i]=pi;sp();
- var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"><button type="button" class="m'+(pref.ms?' on':'')+'">Maksud (Malay)</button><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="x">Close</button></div>';
+ var d=cache[i],n=d.pages.length;pi=Math.max(0,Math.min(n-1,pi));pos[i]=pi;last={i:i,p:d.pages[pi].p};sp();
+ var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"><button type="button" class="m'+(pref.ms?' on':'')+'">Maksud (Malay)</button><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="nt'+(pref.nt?' on':'')+'">Night</button><button type="button" class="x">Close</button></div>';
  var nav='<div class="nv"><button type="button" class="pv"'+(pi===0?' disabled':'')+'>‹ Back</button><span class="wh"><b>Page '+pg.p+'</b>'+SIT[k]+' · '+(pi-d.st0[k]+1)+' of '+(lastOf(d,k)-d.st0[k]+1)+'</span><button type="button" class="nx"'+(pi===n-1?' disabled':'')+'>Next ›</button></div>';
  h+=nav+'<div class="qp">';var open=false;
  pg.a.forEach(function(v){
@@ -548,21 +611,30 @@ function draw(i,box,pi){
   h+=pref.ms?'<span class="qa">'+t+'<span class="ms"><b>'+v[0]+':'+v[1]+'</b>'+esc(v[4])+'</span></span>':t;});
  if(open)h+='</div>';h+='</div>';
  if(pi===lastOf(d,k))h+='<button type="button" class="sb" data-k="'+(k+1)+'"></button>';
- h+=nav;box.innerHTML=h;box.style.setProperty('--qs',pref.qs+'px');
+ if(pi===n-1){var tb=zs[i].querySelector('.tb:not(.none)');if(tb)h+='<div class="endt"><div class="eh">Today’s tadabbur</div>'+tb.outerHTML+'</div>'}
+ h+=nav+'<p class="sw">Swipe right for the next page, like turning a mushaf.</p>';box.innerHTML=h;box.style.setProperty('--qs',pref.qs+'px');box.classList.toggle('night',!!pref.nt);box._pi=pi;
+ box.querySelector('.nt').onclick=function(){pref.nt=pref.nt?0:1;sp();draw(i,box,pi)};
  box.querySelector('.m').onclick=function(){pref.ms=pref.ms?0:1;sp();draw(i,box,pi)};
  box.querySelectorAll('.fs').forEach(function(b){b.onclick=function(){pref.qs=Math.max(18,Math.min(40,pref.qs+ +b.dataset.d));sp();box.style.setProperty('--qs',pref.qs+'px')}});
  box.querySelector('.x').onclick=function(){toggle(i,false)};
  box.querySelectorAll('.pv').forEach(function(b){b.onclick=function(){draw(i,box,pi-1);top(i)}});
  box.querySelectorAll('.nx').forEach(function(b){b.onclick=function(){draw(i,box,pi+1);top(i)}});
- var sb=box.querySelector('.sb');if(sb)sb.onclick=function(){var kk=+sb.dataset.k;if((st[i]||0)<kk){st[i]=kk;save();if(navigator.vibrate)try{navigator.vibrate(kk>=5?30:8)}catch(e){}}
+ var sb=box.querySelector('.sb');if(sb)sb.onclick=function(){var kk=+sb.dataset.k;if((st[i]||0)<kk){tu.textContent='Undo';setc(i,kk,SIT[kk-1]+' ticked · Juz '+(i+1))}
   if(pi<n-1){draw(i,box,pi+1);top(i)}else paint()};
  zs[i].querySelectorAll('.sit button').forEach(function(b){b.classList.toggle('cur',+b.dataset.k===k+1)});
  paint();}
 function top(i){zs[i].querySelector('.rw').scrollIntoView({block:'start'})}
+var wl=null;function lock(on){try{if(on&&!wl&&navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){wl=l;l.addEventListener('release',function(){wl=null})}).catch(function(){});else if(!on&&wl){wl.release();wl=null}}catch(e){}}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&document.querySelector('.rdr:not([hidden])'))lock(true)});
+function swipe(i,box){if(box._sw)return;box._sw=1;var x0=0,y0=0;
+ box.addEventListener('touchstart',function(e){var t=e.changedTouches[0];x0=t.clientX;y0=t.clientY},{passive:true});
+ box.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx)*0.6)return;
+  var n=cache[i].pages.length,p=box._pi+(dx>0?1:-1);if(p<0||p>=n)return;draw(i,box,p);top(i)},{passive:true})}
 function toggle(i,show,k,pg){
  var z=zs[i],box=z.querySelector('.rdr'),btn=z.querySelector('.rd');
  if(show===undefined)show=box.hidden;box.hidden=!show;btn.setAttribute('aria-expanded',show);btn.textContent=show?'Hide Juz '+(i+1):'Read Juz '+(i+1)+' here';
- if(!show){z.querySelectorAll('.sit button').forEach(function(b){b.classList.remove('cur')});z.scrollIntoView({block:'start'});return}
+ if(!show){z.querySelectorAll('.sit button').forEach(function(b){b.classList.remove('cur')});if(!document.querySelector('.rdr:not([hidden])'))lock(false);z.scrollIntoView({block:'start'});return}
+ lock(true);swipe(i,box);
  function go(){var d=cache[i],c=st[i]||0,p;
   if(pg){p=0;d.pages.forEach(function(x,y){if(x.p<=pg)p=y})}else if(k)p=d.st0[k-1];else if(pos[i]!=null)p=pos[i];else p=c>0&&c<5?d.st0[c]:0;
   draw(i,box,p);top(i)}
@@ -579,13 +651,16 @@ function tab(t,push){document.querySelectorAll('.tabs [data-t]').forEach(functio
 document.querySelectorAll('.tabs [data-t]').forEach(function(b){b.onclick=function(){tab(b.dataset.t,1);window.scrollTo(0,0)}});
 tab(location.hash==='#duas'?'duas':'juz');addEventListener('hashchange',function(){tab(location.hash==='#duas'?'duas':'juz')});
 
-var SP=[1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582];
+var SP0=[1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582];
 document.querySelectorAll('#cal button').forEach(function(b,i){b.onclick=function(){zs[i].scrollIntoView({behavior:'smooth',block:'start'})}});
 document.getElementById('gf').onsubmit=function(e){e.preventDefault();var v=parseInt(document.getElementById('gp').value,10),m=document.getElementById('gm');
- if(!(v>=1&&v<=604)){m.textContent='Type a page from 1 to 604';return}m.textContent='';var j=0;for(var x=0;x<30;x++)if(SP[x]<=v)j=x;
+ if(!(v>=1&&v<=604)){m.textContent='Type a page from 1 to 604';return}m.textContent='';var j=0;for(var x=0;x<30;x++)if(SP0[x]<=v)j=x;
  if(document.getElementById('t-juz').hidden)tab('juz',1);toggle(j,true,null,v);document.getElementById('gp').blur()};
-document.getElementById('go').onclick=function(){var i=next();if(i<0)i=29;zs[i].scrollIntoView({behavior:'smooth',block:'start'})};
-var rs=document.getElementById('rs'),arm=0;rs.onclick=function(){if(!arm){arm=1;rs.textContent='Tap again to clear all';setTimeout(function(){arm=0;rs.textContent='Reset'},4000);return}arm=0;rs.textContent='Reset';st={};save();paint();};
+document.getElementById('go').onclick=function(){document.getElementById('cb').click()};
+document.getElementById('cb').onclick=function(){var t=target();if(!t)return;if(document.getElementById('t-juz').hidden)tab('juz',1);toggle(t.i,true,null,t.p||undefined)};
+var rd=document.getElementById('rd');try{rd.value=localStorage.getItem(DK)||''}catch(e){}
+rd.onchange=function(){try{if(rd.value)localStorage.setItem(DK,rd.value);else localStorage.removeItem(DK)}catch(e){}paint()};
+var rs=document.getElementById('rs'),arm=0;rs.onclick=function(){if(!arm){arm=1;rs.textContent='Tap again to clear all';setTimeout(function(){arm=0;rs.textContent='Reset'},4000);return}arm=0;rs.textContent='Reset';st={};last=null;pos={};sp();save();paint();};
 paint();
 })();
 </script>
