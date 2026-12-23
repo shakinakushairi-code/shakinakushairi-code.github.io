@@ -113,16 +113,18 @@ body.sealed #rcv .again,body.sealed #rcv .me,body.sealed .home{opacity:0}
 @keyframes float{0%,100%{transform:translateY(0) rotateX(8deg) rotate(-1.4deg)}50%{transform:translateY(-9px) rotateX(3deg) rotate(1.2deg)}}
 .envw.op .env{animation-play-state:paused}
 .env.sink{transform:translateY(70px) scale(.96);opacity:0}
-.env .eb{position:absolute;inset:0;border-radius:10px;background:#EDE2CC;box-shadow:0 30px 46px -20px rgba(60,50,90,.6),0 10px 20px -10px rgba(60,50,90,.4);z-index:1}
+.env .eb{position:absolute;inset:0;border-radius:10px;background:#EDE2CC;box-shadow:inset 0 0 0 1.6px var(--ink),0 30px 46px -20px rgba(60,50,90,.6),0 10px 20px -10px rgba(60,50,90,.4);z-index:1}
 .env .gw{position:absolute;left:-20%;right:-20%;top:-70%;height:110%;z-index:2;pointer-events:none;background:radial-gradient(50% 50% at 50% 70%,rgba(255,250,225,.95) 0%,rgba(255,232,170,.5) 35%,rgba(255,220,150,0) 70%);opacity:0;transform:scale(.6);transition:opacity 1.4s ease,transform 1.8s cubic-bezier(.2,.7,.2,1)}
 .env.s2 .gw{opacity:1;transform:scale(1)}
 .env.sink .gw{opacity:0}
 .env .pk{position:absolute;left:9%;right:9%;top:7%;height:88%;border-radius:18px;z-index:2;text-align:center;padding-top:8px;box-shadow:0 -4px 18px rgba(255,230,160,.35);transition:transform 1.5s cubic-bezier(.25,.8,.25,1),opacity .5s ease}
 .env .pk:before{content:"";position:absolute;inset:6px;border:1.2px solid var(--ink);opacity:.6;border-radius:14px 18px 13px 16px/16px 13px 18px 14px}
 .env .pk .mini{width:120px;height:86px;display:block;margin:0 auto}
-.env .ef{position:absolute;inset:0;z-index:3;border-radius:10px;overflow:hidden;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.env .ef{position:absolute;inset:0;z-index:3;border-radius:10px;overflow:hidden;box-shadow:inset 0 0 0 1.6px var(--ink);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.env:not(.s2) .ef{clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%)}
 .env .ef svg,.env .fl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.env .ol{position:absolute;inset:0;z-index:5;pointer-events:none;border:1.6px solid var(--ink);border-radius:12px 16px 10px 14px/14px 10px 16px 12px}
+.env .ol{position:absolute;inset:0;z-index:5;pointer-events:none;border:1.6px solid var(--ink);border-radius:12px 16px 10px 14px/14px 10px 16px 12px;transition:opacity .5s ease}
+.env.s3 .ol{opacity:0}
 .env .fl{position:absolute;left:0;right:0;top:0;height:56%;z-index:4;transform-origin:50% 0;transform-style:preserve-3d;transform:perspective(900px) rotateX(0);transition:transform 1.3s cubic-bezier(.55,0,.25,1)}
 .env .fl i{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .env .fl .ff{background-color:#FAF3E4}
