@@ -114,6 +114,18 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .tb .fyi{margin-top:4px}
 .dua{background:var(--card);border-right:4px solid var(--gold);border-radius:4px;padding:10px 14px 12px;margin:10px 0;break-inside:avoid}
 .dua.hl2{border-right-color:var(--accent)}
+.L.le{display:none}html.en .L.le{display:inline}html.en .L.lm{display:none}
+.lg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;vertical-align:middle;flex:0 0 auto;background:#fff}
+.lg button,.rt .lg button{font:700 11.5px Mulish,sans-serif;border:0;border-radius:0;background:transparent;color:var(--muted);padding:5px 10px;cursor:pointer;margin:0}
+.lg button[aria-pressed=true],.rt .lg button[aria-pressed=true]{background:var(--ink);color:#F3ECDF}
+.dh{display:flex;align-items:center;justify-content:space-between;gap:10px}.dh h2{margin-bottom:0}
+.dch{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;margin:6px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.dch::-webkit-scrollbar{display:none}
+.dch button{flex:0 0 auto;font:700 13px Mulish,sans-serif;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer;white-space:nowrap}
+.dch button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.dch .cn{font-weight:400;opacity:.75;margin-left:6px;font-size:11.5px}
+.dcat[hidden]{display:none}
+.ms sup{font-size:9px;color:var(--accent);margin-left:1px}.fn{margin:3px 0 0;font:400 13px/1.45 Mulish,sans-serif;color:var(--muted)}.fn summary{cursor:pointer;font-weight:700;font-size:12px;color:var(--accent);list-style:none}.fn summary::-webkit-details-marker{display:none}.fn summary::before{content:'+ '}.fn[open] summary::before{content:'− '}
+.cr{font:italic 12px/1.4 Mulish,sans-serif;color:var(--muted);text-align:left;direction:ltr;margin:8px 0 0}
 .done{background:#3F6B45;color:#fff;font:700 15px Mulish,sans-serif;border-radius:8px;padding:12px 16px;margin:16px 0;text-align:center}
 .wk{font:800 11px Mulish,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:22px 0 4px}
 @media screen{.zt{font-size:11.5px}}
@@ -135,7 +147,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .pn::before,.pn::after{content:"";flex:1;border-top:1px solid var(--line)}
 .qt{font-family:"Amiri Quran",Amiri,serif;direction:rtl;text-align:justify;text-align-last:right;font-size:var(--qs,26px);line-height:2.15;color:var(--ink);word-spacing:1px}
 .qa{display:block;padding:6px 0;border-bottom:1px dashed var(--line)}
-.ms{font:400 15px/1.5 Mulish,sans-serif;direction:ltr;text-align:left;color:var(--muted);margin:2px 0 4px}
+.ms{display:block;unicode-bidi:isolate;text-align-last:left;font:400 15px/1.5 Mulish,sans-serif;direction:ltr;text-align:left;color:var(--muted);margin:2px 0 4px}
 .ms b{color:var(--accent);font-weight:800;margin-right:4px}
 .an{color:var(--accent);font-size:.8em;white-space:nowrap}
 .sur{text-align:center;margin:14px 0 6px;padding:8px 6px;border:1.5px solid var(--gold);border-radius:6px;background:var(--card)}
@@ -193,7 +205,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 .rdr.night .pn,.rdr.night .nv .wh{color:#9AA79E}.rdr.night .nv .wh b{color:#ECE4D0}
 .rdr.night .sur{background:#1b231f;border-color:#6b5a3a}.rdr.night .sur .se{color:#9AA79E}.rdr.night .sur .sn{color:#E3A97E}
 .rdr.night .ms{color:#A9B3AB}.rdr.night .qa{border-color:#2b3530}
-.rdr.night .rt{border-color:#2b3530}.rdr.night .rt button{background:#1b231f;color:#ECE4D0;border-color:#33403a}.rdr.night .rt button.on{background:#ECE4D0;color:#121815}
+.rdr.night .rt{border-color:#2b3530}.rdr.night .rt button{background:#1b231f;color:#ECE4D0;border-color:#33403a}.rdr.night .rt button.on{background:#ECE4D0;color:#121815}.rdr.night .lg{background:#1b231f;border-color:#33403a}.rdr.night .rt .lg button{background:transparent;color:#A9B3AB}.rdr.night .rt .lg button[aria-pressed=true]{background:#ECE4D0;color:#121815}
 .rdr.night .nv button{background:#ECE4D0;color:#121815;border-color:#ECE4D0}.rdr.night .nv button:disabled{background:transparent;color:#5d6a62;border-color:#2b3530}
 .rdr.night .sb{background:#1b231f}
 .rdr.night .tb{background:#1b231f;color:#ECE4D0}
@@ -208,16 +220,16 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 @media print{.tabs,.calw,.gf{display:none!important}.tab[hidden]{display:block!important}}
 @media screen and (max-width:640px){.qt{font-size:var(--qs,24px)}.rdr{padding:6px 8px 10px;margin-left:-4px;margin-right:-4px}}
 @media print{.rw,.rdr{display:none!important}}
-</style></head><body>
+</style><script>try{if(localStorage.getItem('ilm-lang')==='en')document.documentElement.classList.add('en')}catch(e){}</script></head><body>
 <div class="wm">SK</div>
 <nav class="topbar"><a href="../">← All notes</a></nav>
 <header>
   <div class="kicker">Ramadan · Khatam Al-Quran</div>
   <h1>Ramadan <em>with the Quran</em></h1>
-  <div class="meta">One juz a day &nbsp;|&nbsp; about 20 pages &nbsp;|&nbsp; a short tadabbur from my class notes &nbsp;|&nbsp; sahih Ramadan duas</div>
+  <div class="meta">One juz a day &nbsp;|&nbsp; about 20 pages &nbsp;|&nbsp; a short tadabbur from my class notes &nbsp;|&nbsp; sahih duas by topic</div>
 </header>
 
-<nav class="tabs" role="tablist" aria-label="Sections"><button type="button" role="tab" data-t="juz" aria-selected="true">Juz tracker</button><button type="button" role="tab" data-t="duas" aria-selected="false">Ramadan duas</button></nav>
+<nav class="tabs" role="tablist" aria-label="Sections"><button type="button" role="tab" data-t="juz" aria-selected="true">Juz tracker</button><button type="button" role="tab" data-t="duas" aria-selected="false">Duas</button></nav>
 
 <section class="tab" id="t-juz">
 
@@ -236,7 +248,7 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 
 <div class="dalil">
   <p class="ar">شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ</p>
-  <p class="tr">"Bulan Ramadan yang padanya diturunkan Al-Quran, sebagai petunjuk bagi manusia dan penjelasan-penjelasan mengenai petunjuk itu serta pembeza (antara yang benar dan yang salah)."</p>
+  <p class="tr"><span class="L lm">"Bulan Ramadan yang padanya diturunkan Al-Quran, sebagai petunjuk bagi manusia dan penjelasan-penjelasan mengenai petunjuk itu serta pembeza (antara yang benar dan yang salah)."</span><span class="L le">"The month of Ramaḍān [is that] in which was revealed the Qur’ān, a guidance for the people and clear proofs of guidance and criterion."</span></p>
   <p class="ref">Al-Baqarah 2:185</p>
 </div>
 <p class="small">Jibril a.s. met the Prophet ﷺ every night of Ramadan to study the Quran with him (Bukhari 6, Ibn 'Abbas). Ramadan has always been the month of the Quran.</p>
@@ -570,13 +582,14 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 
 <section class="tab" id="t-duas" hidden>
 
-<h2>Duas for Ramadan</h2>
-<p class="small">Each one checked on sunnah.com and dorar.net. Five are sahih; the iftar dua is hasan, marked below.</p>
-
+<div class="dh"><h2>Duas</h2><span class="lg" role="group" aria-label="Translation language"><button type="button" data-l="ms" aria-pressed="true">BM</button><button type="button" data-l="en" aria-pressed="false">EN</button></span></div>
+<p class="small">Tap a group to see its duas. Each one is from the Quran or a sahih hadith, checked on quran.com, sunnah.com and dorar.net. The one exception is the iftar dua, which is hasan and marked.</p>
+<div class="dch" role="tablist" aria-label="Dua categories"><button type="button" role="tab" data-c="ramadan" aria-selected="true" aria-controls="dc-ramadan">Ramadan<span class="cn">7</span></button><button type="button" role="tab" data-c="self" aria-selected="false" aria-controls="dc-self">For yourself<span class="cn">6</span></button><button type="button" role="tab" data-c="family" aria-selected="false" aria-controls="dc-family">Family<span class="cn">4</span></button><button type="button" role="tab" data-c="forgive" aria-selected="false" aria-controls="dc-forgive">Forgiveness<span class="cn">4</span></button><button type="button" role="tab" data-c="both" aria-selected="false" aria-controls="dc-both">This life &amp; the next<span class="cn">3</span></button></div>
+<div class="dcat" id="dc-ramadan" role="tabpanel">
 <div class="dua">
   <div class="zt">When you break your fast</div>
   <p class="ar">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ</p>
-  <p class="tr">"Telah hilang dahaga, telah basah urat-urat, dan telah tetap pahala, insya-Allah." The Prophet ﷺ said this when he broke his fast.</p>
+  <p class="tr"><span class="L lm">"Telah hilang dahaga, telah basah urat-urat, dan telah tetap pahala, insya-Allah."</span><span class="L le">"The thirst is gone, the veins are moist, and the reward is certain, if Allah wills."</span> The Prophet ﷺ said this when he broke his fast.</p>
   <p class="ref">Abu Dawud 2357 (Ibn 'Umar) · <span class="hs">Hasan</span> (al-Albani; ad-Daraqutni, Ibn Hajar)</p>
   <p class="fyi">Hasan is the grade just below sahih. Hadith scholars accept both as authentic and usable as dalil.</p>
   <p class="fyi">The popular <i>"Allahumma laka sumtu wa 'ala rizqika aftartu"</i> is a mursal narration (Abu Dawud 2358), graded da'if by al-Albani, Ibn Baz and others, so I've left it out. <i>Wa bika amantu</i> isn't in any narration.</p>
@@ -585,21 +598,21 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <div class="dua">
   <div class="zt">When someone hosts you for iftar</div>
   <p class="ar">أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ</p>
-  <p class="tr">"Semoga orang-orang yang berpuasa berbuka di sisi kamu, orang-orang yang baik memakan makanan kamu, dan para malaikat berselawat (mendoakan) kamu." Said by the Prophet ﷺ after eating at Sa'd bin 'Ubadah's house.</p>
+  <p class="tr"><span class="L lm">"Semoga orang-orang yang berpuasa berbuka di sisi kamu, orang-orang yang baik memakan makanan kamu, dan para malaikat berselawat (mendoakan) kamu."</span><span class="L le">"May those who are fasting break their fast with you, may the righteous eat your food, and may the angels pray for you."</span> Said by the Prophet ﷺ after eating at Sa'd bin 'Ubadah's house.</p>
   <p class="ref">Abu Dawud 3854 (Anas) · Sahih (al-Albani)</p>
 </div>
 
 <div class="dua">
   <div class="zt">When someone provokes you while fasting</div>
   <p class="ar">إِنِّي صَائِمٌ، إِنِّي صَائِمٌ</p>
-  <p class="tr">"Aku sedang berpuasa, aku sedang berpuasa." Fasting is a shield: if someone insults you or picks a fight, say this, twice.</p>
+  <p class="tr"><span class="L lm">"Aku sedang berpuasa, aku sedang berpuasa."</span><span class="L le">"I am fasting, I am fasting."</span> Fasting is a shield: if someone insults you or picks a fight, say this, twice.</p>
   <p class="ref">Bukhari 1894; Muslim 1151 (Abu Hurairah) · Sahih</p>
 </div>
 
 <div class="dua">
   <div class="zt">Qunut in witr</div>
   <p class="ar">اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ</p>
-  <p class="tr">"Ya Allah, berilah aku petunjuk bersama orang yang Engkau beri petunjuk, sejahterakan aku bersama orang yang Engkau sejahterakan, peliharalah aku bersama orang yang Engkau pelihara, berkatilah apa yang Engkau berikan kepadaku, dan lindungilah aku daripada keburukan apa yang Engkau tetapkan. Sesungguhnya Engkaulah yang menetapkan dan tiada yang menetapkan ke atas-Mu. Tidak akan hina orang yang Engkau pimpin, dan tidak akan mulia orang yang Engkau musuhi. Maha Berkat Engkau, wahai Tuhan kami, dan Maha Tinggi." Taught by the Prophet ﷺ to al-Hasan bin 'Ali r.a. for the witr.</p>
+  <p class="tr"><span class="L lm">"Ya Allah, berilah aku petunjuk bersama orang yang Engkau beri petunjuk, sejahterakan aku bersama orang yang Engkau sejahterakan, peliharalah aku bersama orang yang Engkau pelihara, berkatilah apa yang Engkau berikan kepadaku, dan lindungilah aku daripada keburukan apa yang Engkau tetapkan. Sesungguhnya Engkaulah yang menetapkan dan tiada yang menetapkan ke atas-Mu. Tidak akan hina orang yang Engkau pimpin, dan tidak akan mulia orang yang Engkau musuhi. Maha Berkat Engkau, wahai Tuhan kami, dan Maha Tinggi."</span><span class="L le">"O Allah, guide me among those You have guided, keep me well among those You have kept well, take care of me among those You have taken care of, bless me in what You have given, and protect me from the evil of what You have decreed. You decree, and nothing is decreed over You. Whoever You take as Your friend is never humbled, and whoever You take as an enemy is never honoured. Blessed are You, our Lord, and Exalted."</span> Taught by the Prophet ﷺ to al-Hasan bin 'Ali r.a. for the witr.</p>
   <p class="ref">Abu Dawud 1425; Tirmidhi 464 · Sahih (al-Albani)</p>
   <p class="fyi"><i>Wa la ya'izzu man 'adayt</i> isn't in every narration; al-Albani says the addition is established. Scholars differ on when qunut in witr is read: in the Shafi'i mazhab, in the second half of Ramadan; others read it more often. Both are practised.</p>
 </div>
@@ -607,23 +620,155 @@ a.xref{color:var(--accent);text-decoration:underline;text-decoration-thickness:1
 <div class="dua">
   <div class="zt">After witr · 3×</div>
   <p class="ar">سُبْحَانَ الْمَلِكِ الْقُدُّوسِ</p>
-  <p class="tr">"Maha Suci Raja Yang Maha Suci." Three times after the salam of witr, raising the voice on the third.</p>
+  <p class="tr"><span class="L lm">"Maha Suci Raja Yang Maha Suci."</span><span class="L le">"Glory be to the King, the Most Holy."</span> Three times after the salam of witr, raising the voice on the third.</p>
   <p class="ref">Abu Dawud 1430 (Ubayy bin Ka'b) · Sahih (al-Albani); 3× and the raised voice: An-Nasa'i 1732 · Sahih</p>
 </div>
 
 <div class="dua hl2">
   <div class="zt">Laylatul Qadr · the last ten nights</div>
   <p class="ar">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</p>
-  <p class="tr">"Ya Allah, sesungguhnya Engkau Maha Pemaaf, Engkau suka memaafkan, maka maafkanlah aku." 'Aisyah r.a. asked what to say if she knew which night it was, and this is what the Prophet ﷺ taught her.</p>
+  <p class="tr"><span class="L lm">"Ya Allah, sesungguhnya Engkau Maha Pemaaf, Engkau suka memaafkan, maka maafkanlah aku."</span><span class="L le">"O Allah, You are the One who pardons, and You love to pardon, so pardon me."</span> 'Aisyah r.a. asked what to say if she knew which night it was, and this is what the Prophet ﷺ taught her.</p>
   <p class="ref">Tirmidhi 3513 (hasan sahih); Ibn Majah 3850 (Aisyah) · Sahih (al-Albani)</p>
   <p class="fyi">Some prints add <i>karim</i> (<i>'afuwwun karim</i>). Most narrations on dorar.net don't have it, so I've used the shorter wording. Seek the night in the odd nights of the last ten (Bukhari 2017), and whoever stands in it with iman and hoping for reward is forgiven his past sins (Bukhari 1901).</p>
 </div>
 
+<div class="dua">
+  <div class="zt">That Allah accepts your fasting and reading</div>
+  <p class="ar">رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami! Terimalah daripada kami (amal kami); sesungguhnya Engkaulah yang Maha Mendengar, lagi Maha mengetahui."</span><span class="L le">"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing."</span> The dua of Nabi Ibrahim and Nabi Isma'il a.s. as they raised the Ka'bah.</p>
+  <p class="ref">Al-Baqarah 2:127 · Quran</p>
+</div>
 <p class="small"><b>What about niat puasa?</b> The niat is in the heart (<i>innamal a'malu bin-niyyat</i>, Bukhari 1). The Arabic or Malay lafaz many of us learned (<i>"Sahaja aku berpuasa esok hari…"</i>) is a scholars' wording to help focus the heart, not a dua from a hadith. In the Shafi'i mazhab the niat for Ramadan is made every night before Subuh.</p>
+</div>
+<div class="dcat" id="dc-self" role="tabpanel" hidden>
+<div class="dua">
+  <div class="zt">For more knowledge</div>
+  <p class="ar">رَبِّ زِدْنِى عِلْمًۭا</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhanku, tambahilah ilmuku."</span><span class="L le">"My Lord, increase me in knowledge."</span> Allah tells the Prophet ﷺ to ask for this.</p>
+  <p class="ref">Ta Ha 20:114 · Quran</p>
+</div>
 
+<div class="dua">
+  <div class="zt">That your heart stays guided</div>
+  <p class="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami! Janganlah Engkau memesongkan hati kami sesudah Engkau beri petunjuk kepada kami, dan kurniakanlah kepada kami limpah rahmat dari sisiMu; sesungguhnya Engkau jualah Tuhan Yang melimpah-limpah pemberianNya."</span><span class="L le">"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."</span> The dua of those firm in knowledge (3:7).</p>
+  <p class="ref">Ali 'Imran 3:8 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">Ya Muqallibal qulub</div>
+  <p class="ar">يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan yang membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu."</span><span class="L le">"O Turner of hearts, keep my heart firm upon Your religion."</span> Anas r.a. said the Prophet ﷺ said this often.</p>
+  <p class="ref">Tirmidhi 2140 (Anas) · at-Tirmidhi: hasan; al-Albani: sahih</p>
+  <p class="fyi">Scholars differ slightly on its grade: at-Tirmidhi called it hasan; al-Albani, al-Hakim and others graded it sahih. Either way it is accepted as authentic.</p>
+</div>
+
+<div class="dua">
+  <div class="zt">Guidance, taqwa, purity and enough</div>
+  <p class="ar">اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى</p>
+  <p class="tr"><span class="L lm">"Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, kesucian diri dan rasa cukup."</span><span class="L le">"O Allah, I ask You for guidance, taqwa, purity and self-sufficiency."</span> One of the duas the Prophet ﷺ used to make.</p>
+  <p class="ref">Muslim 2721 (Ibn Mas'ud) · Sahih</p>
+</div>
+
+<div class="dua">
+  <div class="zt">After every solat</div>
+  <p class="ar">اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ</p>
+  <p class="tr"><span class="L lm">"Ya Allah, bantulah aku untuk mengingati-Mu, bersyukur kepada-Mu dan beribadah kepada-Mu dengan sebaik-baiknya."</span><span class="L le">"O Allah, help me to remember You, to thank You, and to worship You well."</span> The Prophet ﷺ took Mu'adh's hand, told him "I love you", and told him never to leave saying this at the end of every solat.</p>
+  <p class="ref">Abu Dawud 1522 (Mu'adh bin Jabal) · Sahih (al-Albani)</p>
+  <p class="fyi">Scholars differ on whether <i>dubur kulli solat</i> means just before the salam or just after it. Both are said.</p>
+</div>
+
+<div class="dua">
+  <div class="zt">When worry or grief weighs on you</div>
+  <p class="ar">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ</p>
+  <p class="tr"><span class="L lm">"Ya Allah, aku berlindung kepada-Mu daripada gelisah dan sedih, daripada lemah dan malas, daripada pengecut dan kedekut, daripada beratnya hutang dan daripada dikuasai orang."</span><span class="L le">"O Allah, I seek refuge in You from worry and grief, from helplessness and laziness, from cowardice and stinginess, from the weight of debt and from being overpowered by others."</span> Anas r.a. often heard the Prophet ﷺ say this.</p>
+  <p class="ref">Bukhari 6369 (Anas) · Sahih</p>
+</div>
+</div>
+<div class="dcat" id="dc-family" role="tabpanel" hidden>
+<div class="dua">
+  <div class="zt">For your parents</div>
+  <p class="ar">رَبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhanku! Cucurilah rahmat kepada mereka berdua sebagaimana mereka telah mencurahkan kasih sayangnya memelihara dan mendidikku semasa kecil."</span><span class="L le">"My Lord, have mercy upon them as they brought me up [when I was] small."</span> Said with humility and mercy towards them.</p>
+  <p class="ref">Al-Isra' 17:24 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">Forgiveness for you, your parents and the believers</div>
+  <p class="ar">رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami! Berilah ampun bagiku dan bagi kedua ibu bapaku serta bagi orang-orang yang beriman, pada masa berlakunya hitungan amal dan pembalasan."</span><span class="L le">"Our Lord, forgive me and my parents and the believers the Day the account is established."</span> A dua of Nabi Ibrahim a.s.</p>
+  <p class="ref">Ibrahim 14:41 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">That you and your children keep the solat</div>
+  <p class="ar">رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhanku! Jadikanlah daku orang yang mendirikan sembahyang dan demikianlah juga zuriat keturunanku. Wahai Tuhan kami, perkenankanlah doa permohonanku."</span><span class="L le">"My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication."</span> A dua of Nabi Ibrahim a.s.</p>
+  <p class="ref">Ibrahim 14:40 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">For your spouse and children</div>
+  <p class="ar">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami, berilah kami beroleh dari isteri-isteri dan zuriat keturunan kami: perkara-perkara yang menyukakan hati melihatnya, dan jadikanlah kami imam ikutan bagi orang-orang yang (mahu) bertaqwa."</span><span class="L le">"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us a leader [i.e., example] for the righteous."</span> From the qualities of 'Ibad ar-Rahman, the servants of the Most Merciful.</p>
+  <p class="ref">Al-Furqan 25:74 · Quran</p>
+</div>
+</div>
+<div class="dcat" id="dc-forgive" role="tabpanel" hidden>
+<div class="dua hl2">
+  <div class="zt">Sayyidul Istighfar · the best way to ask forgiveness</div>
+  <p class="ar">اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ</p>
+  <p class="tr"><span class="L lm">"Ya Allah, Engkaulah Tuhanku, tiada tuhan melainkan Engkau. Engkau menciptakan aku dan aku hamba-Mu. Aku berpegang pada janji dan ikrarku kepada-Mu sedaya upayaku. Aku berlindung kepada-Mu daripada keburukan apa yang telah aku lakukan. Aku mengakui nikmat-Mu ke atasku dan aku mengakui dosaku, maka ampunilah aku, kerana tiada yang mengampunkan dosa melainkan Engkau."</span><span class="L le">"O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I hold to Your covenant and my promise to You as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sin, so forgive me, for none forgives sins but You."</span> Whoever says it in the day with firm belief and dies before evening is of the people of Jannah, and the same for the night.</p>
+  <p class="ref">Bukhari 6306 (Shaddad bin Aus) · Sahih</p>
+</div>
+
+<div class="dua">
+  <div class="zt">The dua of Nabi Adam and Hawa a.s.</div>
+  <p class="ar">رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami, kami telah menganiaya diri kami sendiri, dan kalau Engkau tidak mengampunkan kami dan memberi rahmat kepada kami, nescaya menjadilah kami dari orang-orang yang rugi."</span><span class="L le">"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers."</span></p>
+  <p class="ref">Al-A'raf 7:23 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">The dua of Nabi Yunus a.s.</div>
+  <p class="ar">لَآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ</p>
+  <p class="tr"><span class="L lm">"Sesungguhnya tiada Tuhan (yang dapat menolong) melainkan Engkau (ya Allah)! Maha Suci Engkau (daripada melakukan aniaya, tolongkanlah daku)! Sesungguhnya aku adalah dari orang-orang yang menganiaya diri sendiri."</span><span class="L le">"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."</span> Called out in the darkness, from the belly of the whale.</p>
+  <p class="ref">Al-Anbiya' 21:87 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">100 times in a sitting</div>
+  <p class="ar">رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhanku, ampunilah aku dan terimalah taubatku. Sesungguhnya Engkaulah Yang Maha Menerima taubat, lagi Maha Penyayang."</span><span class="L le">"My Lord, forgive me and accept my repentance. You are the One who accepts repentance, the Most Merciful."</span> Ibn 'Umar r.a. said they would count the Prophet ﷺ saying this a hundred times in one sitting.</p>
+  <p class="ref">Abu Dawud 1516 (Ibn 'Umar) · Sahih (al-Albani)</p>
+</div>
+<p class="small">The Laylatul Qadr dua, <i>Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'anni</i>, is also a dua for forgiveness. It's under Ramadan.</p>
+</div>
+<div class="dcat" id="dc-both" role="tabpanel" hidden>
+<div class="dua">
+  <div class="zt">Good in this world and the next</div>
+  <p class="ar">رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami dari azab neraka."</span><span class="L le">"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire."</span> The dua the Prophet ﷺ made most often (Bukhari 6389, Anas).</p>
+  <p class="ref">Al-Baqarah 2:201 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">Ease, pardon and mercy</div>
+  <p class="ar">رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ</p>
+  <p class="tr"><span class="L lm">"Wahai Tuhan kami! Janganlah Engkau mengirakan kami salah jika kami lupa atau kami tersalah. Wahai Tuhan kami ! Janganlah Engkau bebankan kepada kami bebanan yang berat sebagaimana yang telah Engkau bebankan kepada orang-orang yang terdahulu daripada kami. Wahai Tuhan kami! Janganlah Engkau pikulkan kepada kami apa yang kami tidak terdaya memikulnya. Dan maafkanlah kesalahan kami, serta ampunkanlah dosa kami, dan berilah rahmat kepada kami. Engkaulah Penolong kami; oleh itu, tolonglah kami untuk mencapai kemenangan terhadap kaum-kaum yang kafir."</span><span class="L le">"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people."</span> From the last ayah of Al-Baqarah. Whoever recites its last two ayat at night, they are enough for him (Bukhari 5009, Abu Mas'ud).</p>
+  <p class="ref">Al-Baqarah 2:286 · Quran</p>
+</div>
+
+<div class="dua">
+  <div class="zt">That Allah keeps His blessings on you</div>
+  <p class="ar">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ</p>
+  <p class="tr"><span class="L lm">"Ya Allah, aku berlindung kepada-Mu daripada hilangnya nikmat-Mu, berubahnya kesejahteraan yang Engkau berikan, datangnya azab-Mu secara tiba-tiba, dan segala kemurkaan-Mu."</span><span class="L le">"O Allah, I seek refuge in You from the passing of Your blessings, the changing of the well-being You gave me, the suddenness of Your punishment, and all that angers You."</span> One of the duas the Prophet ﷺ used to make.</p>
+  <p class="ref">Muslim 2739 (Ibn 'Umar) · Sahih</p>
+</div>
+</div>
 </section>
 
-<footer>Personal notes, compiled for revision and sharing. All ayat and hadith checked against quran.com, sunnah.com and dorar.net. Juz and page numbers follow the standard 604-page Madinah mushaf.<br><span class="fyi">Quran text: Uthmani script from the <a class="xref" href="https://tanzil.net" target="_blank" rel="noopener">Tanzil Project</a>, shown as published. Malay maksud: Abdullah Muhammad Basmeih.</span> Any mistakes are mine — please tegur. والله أعلم</footer>
+<footer>Personal notes, compiled for revision and sharing. All ayat and hadith checked against quran.com, sunnah.com and dorar.net. Juz and page numbers follow the standard 604-page Madinah mushaf.<br><span class="fyi">Quran text: Uthmani script from the <a class="xref" href="https://tanzil.net" target="_blank" rel="noopener">Tanzil Project</a>, shown as published. Malay maksud: Abdullah Muhammad Basmeih. English meaning: Saheeh International, issued by Noor International Center, from <a class="xref" href="https://quranenc.com/en/browse/english_saheeh" target="_blank" rel="noopener">QuranEnc.com</a> (version 1.1.2), shown as published. Meanings of the hadith duas are my own plain wording, checked against sunnah.com.</span> Any mistakes are mine — please tegur. والله أعلم</footer>
 <div class="lt" id="lt" aria-hidden="true"><i id="lf"></i></div>
 <script>
 (function(){
@@ -705,15 +850,23 @@ zs.forEach(function(z,i){z.querySelector('.ct').onclick=function(){var c=nextSit
  if(c>4)c=4;setc(i,c+1,SIT[c]+' ticked · Juz '+(i+1))};
  z.querySelector('.cm').onclick=function(){unsit(i)}});
 
+var LG='ilm-lang',lang='ms',QE={},QD={},QV='';try{lang=localStorage.getItem(LG)==='en'?'en':'ms'}catch(e){}
+function lgb(){return '<button type="button" data-l="ms" aria-pressed="'+(lang==='ms')+'">BM</button><button type="button" data-l="en" aria-pressed="'+(lang==='en')+'">EN</button>'}
+function setLang(l){lang=l==='en'?'en':'ms';try{localStorage.setItem(LG,lang)}catch(e){}document.documentElement.classList.toggle('en',lang==='en');document.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===lang)});document.querySelectorAll('.rdr:not([hidden])').forEach(function(b){if(b._ji!=null&&cache[b._ji])draw(b._ji,b,b._pi)})}
 var D='٠١٢٣٤٥٦٧٨٩',cache={},pref={ms:0,qs:(matchMedia('(max-width:640px)').matches?28:26),nt:0},LK='ramadan-last',last=null,pos={},PK='ramadan-pos';
 try{pref=Object.assign(pref,JSON.parse(localStorage.getItem('ramadan-reader')||'{}'))}catch(e){}
 try{pos=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
 try{last=JSON.parse(localStorage.getItem(LK)||'null')}catch(e){}var SN=["Al-Fatihah", "Al-Baqarah", "Ali 'Imran", "An-Nisa'", "Al-Ma'idah", "Al-An'am", "Al-A'raf", "Al-Anfal", "At-Taubah", "Yunus", "Hud", "Yusuf", "Ar-Ra'd", "Ibrahim", "Al-Hijr", "An-Nahl", "Al-Isra'", "Al-Kahf", "Maryam", "Ta-Ha", "Al-Anbiya'", "Al-Hajj", "Al-Mu'minun", "An-Nur", "Al-Furqan", "Ash-Shu'ara'", "An-Naml", "Al-Qasas", "Al-'Ankabut", "Ar-Rum", "Luqman", "As-Sajdah", "Al-Ahzab", "Saba'", "Fatir", "Yasin", "As-Saffat", "Sad", "Az-Zumar", "Ghafir", "Fussilat", "Ash-Shura", "Az-Zukhruf", "Ad-Dukhan", "Al-Jathiyah", "Al-Ahqaf", "Muhammad", "Al-Fath", "Al-Hujurat", "Qaf", "Adh-Dhariyat", "At-Tur", "An-Najm", "Al-Qamar", "Ar-Rahman", "Al-Waqi'ah", "Al-Hadid", "Al-Mujadilah", "Al-Hashr", "Al-Mumtahanah", "As-Saff", "Al-Jumu'ah", "Al-Munafiqun", "At-Taghabun", "At-Talaq", "At-Tahrim", "Al-Mulk", "Al-Qalam", "Al-Haqqah", "Al-Ma'arij", "Nuh", "Al-Jinn", "Al-Muzzammil", "Al-Muddaththir", "Al-Qiyamah", "Al-Insan", "Al-Mursalat", "An-Naba'", "An-Nazi'at", "'Abasa", "At-Takwir", "Al-Infitar", "Al-Mutaffifin", "Al-Inshiqaq", "Al-Buruj", "At-Tariq", "Al-A'la", "Al-Ghashiyah", "Al-Fajr", "Al-Balad", "Ash-Shams", "Al-Lail", "Ad-Duha", "Ash-Sharh", "At-Tin", "Al-'Alaq", "Al-Qadr", "Al-Bayyinah", "Az-Zalzalah", "Al-'Adiyat", "Al-Qari'ah", "At-Takathur", "Al-'Asr", "Al-Humazah", "Al-Fil", "Quraisy", "Al-Ma'un", "Al-Kauthar", "Al-Kafirun", "An-Nasr", "Al-Masad", "Al-Ikhlas", "Al-Falaq", "An-Nas"],MK='ramadan-mark',mk=null;try{mk=JSON.parse(localStorage.getItem(MK)||'null')}catch(e){}function msave(){try{if(mk)localStorage.setItem(MK,JSON.stringify(mk));else localStorage.removeItem(MK)}catch(e){}}
 function sp(){try{localStorage.setItem('ramadan-reader',JSON.stringify(pref));localStorage.setItem(PK,JSON.stringify(pos));localStorage.setItem(LK,JSON.stringify(last))}catch(e){}}
+function qe(s){if(!QE[s])QE[s]=fetch('https://quranenc.com/api/v1/translation/sura/english_saheeh/'+s).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var m={};d.result.forEach(function(x){m[+x.aya]=[x.translation,x.footnotes||'']});QD[s]=m;if(!QV)fetch('https://quranenc.com/api/v1/translations/list/en').then(function(r){return r.json()}).then(function(l){(l.translations||[]).forEach(function(t){if(t.key==='english_saheeh')QV=t.version});document.querySelectorAll('.qv').forEach(function(e){e.textContent=QV})}).catch(function(){})}).catch(function(e){delete QE[s];throw e});return QE[s]}
+function sup(t){return esc(t).replace(/\[(\d+)\]/g,'<sup>$1</sup>')}
+function mean(v,en,box){var b='<b>'+v[0]+':'+v[1]+'</b>';if(!en)return '<span class="ms" lang="ms">'+b+esc(v[4])+'</span>';var m=QD[v[0]];
+ if(!m)return '<span class="ms">'+b+(box._qf?'<i>The English couldn’t load. Check your connection.</i> ':'<i>Loading English…</i>')+'</span>';var x=m[v[1]]||['',''];
+ return '<span class="ms" lang="en">'+b+sup(x[0])+(x[1]?'<details class="fn"><summary>Notes</summary>'+esc(x[1]).replace(/\n/g,'<br>')+'</details>':'')+'</span>'}
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return D[d]})}
 function esc(t){return String(t).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
 function prep(d){var pages=[],cur=null;
- d.a.forEach(function(v){if(!cur||cur.p!==v[2]){cur={p:v[2],a:[]};pages.push(cur)}cur.a.push(v)});
+ d.a.forEach(function(v,x){v.k=x;if(!cur||cur.p!==v[2]){cur={p:v[2],a:[]};pages.push(cur)}cur.a.push(v)});
  var n=pages.length,base=Math.floor(n/5),rem=n%5,st0=[],acc=0;
  for(var k=0;k<5;k++){st0.push(acc);acc+=base+(k<rem?1:0)}
  d.pages=pages;d.st0=st0;return d}
@@ -721,15 +874,16 @@ function sitOf(d,pi){var k=0;for(var x=0;x<5;x++)if(pi>=d.st0[x])k=x;return k}
 function lastOf(d,k){return k<4?d.st0[k+1]-1:d.pages.length-1}
 function draw(i,box,pi){
  var d=cache[i],n=d.pages.length;pi=Math.max(0,Math.min(n-1,pi));var now=Date.now(),same=box._ji===i&&box._pi===pi;if(box._ji===i&&box._pg!=null&&pi>box._pi&&now-box._t0>=MS)markp(i,box._pg);if(!same)box._t0=now;pos[i]=pi;last={i:i,p:d.pages[pi].p};sp();
- var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"'+(box._st?'':' hidden')+'><button type="button" class="m'+(pref.ms?' on':'')+'">Maksud (Malay)</button><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="nt'+(pref.nt?' on':'')+'">Night</button></div>';
+ var pg=d.pages[pi],k=sitOf(d,pi),h='<div class="rt"'+(box._st?'':' hidden')+'><button type="button" class="m'+(pref.ms?' on':'')+'" aria-pressed="'+!!pref.ms+'">'+(lang==='en'?'Meaning':'Maksud')+'</button><span class="lg" role="group" aria-label="Maksud language">'+lgb()+'</span><button type="button" class="fs" data-d="-2" aria-label="Smaller text">A−</button><button type="button" class="fs" data-d="2" aria-label="Bigger text">A+</button><button type="button" class="nt'+(pref.nt?' on':'')+'">Night</button></div>';
  var nav='<div class="nv"><button type="button" class="pv"'+(pi===0?' disabled':'')+'>‹ Back</button><span class="wh"><b>Page '+pg.p+'</b>'+SIT[k]+' · '+(pi-d.st0[k]+1)+' of '+(lastOf(d,k)-d.st0[k]+1)+'<span class="rk" data-p="'+pg.p+'">'+(isR(i,pg.p)?' · ✓ counted':'')+'</span></span><button type="button" class="nx"'+(pi===n-1?' disabled':'')+'>Next ›</button></div>';
+ var en=lang==='en'&&pref.ms,need=[];if(en){pg.a.forEach(function(v){if(!QD[v[0]]&&need.indexOf(v[0])<0)need.push(v[0])});if(need.length)Promise.all(need.map(qe)).then(function(){if(box._ji===i&&box._pi===pi&&!box.hidden)draw(i,box,pi)},function(){if(box._ji===i&&box._pi===pi){box._qf=1;draw(i,box,pi)}})}
  h+=nav+'<div class="qp">';var open=false;
  pg.a.forEach(function(v){
   if(v[1]===1){if(open){h+='</div>';open=false}h+='<div class="sur"><div class="sn">'+esc(d.s[v[0]])+'</div><div class="se">Surah '+SN[v[0]-1]+' · '+v[0]+'</div>'+(v[5]?'<div class="bs">'+esc(v[5])+'</div>':'')+'</div>'}
   if(!open){h+='<div class="qt">';open=true}
   var on=mk&&mk.i===i&&mk.s===v[0]&&mk.a===v[1],t='<span class="ayh'+(on?' mk':'')+'" data-s="'+v[0]+'" data-a="'+v[1]+'">'+esc(v[3])+' <button type="button" class="an" aria-label="Mark ayah '+v[0]+':'+v[1]+' as where I stopped">﴿'+ar(v[1])+'﴾</button></span> ';
-  h+=pref.ms?'<span class="qa">'+t+'<span class="ms"><b>'+v[0]+':'+v[1]+'</b>'+esc(v[4])+'</span></span>':t;});
- if(open)h+='</div>';h+='</div>';
+  h+=pref.ms?'<span class="qa">'+t+mean(v,en,box)+'</span>':t;});
+ if(open)h+='</div>';h+='</div>';if(en)h+='<p class="cr">English: Saheeh International, issued by Noor International Center, from <a class="xref" href="https://quranenc.com/en/browse/english_saheeh" target="_blank" rel="noopener">QuranEnc.com</a> · version <span class="qv">'+esc(QV||'1.1.2')+'</span></p>';box._qf=0;
  if(pi===lastOf(d,k))h+='<button type="button" class="sb" data-k="'+(k+1)+'"></button>';
  if(pi===n-1){var tb=zs[i].querySelector('.tb:not(.none)');if(tb)h+='<div class="endt"><div class="eh">Today’s tadabbur</div>'+tb.outerHTML+'</div>'}
  h+=nav+'<p class="sw">Have to stop? Tap the ayah where you stopped to mark it. Swipe right for the next page.</p>';box.innerHTML=h;box.style.setProperty('--qs',pref.qs+'px');box.classList.toggle('night',!!pref.nt);box._pi=pi;box._ji=i;box._pg=pg.p;clearTimeout(box._dt);box._dt=setTimeout(function(){if(box._ji===i&&box._pg===pg.p&&!box.hidden)markp(i,pg.p,box)},Math.max(1000,DW-(now-box._t0)));
@@ -772,6 +926,8 @@ function tab(t,push){document.querySelectorAll('.tabs [data-t]').forEach(functio
  document.getElementById('t-juz').hidden=t!=='juz';document.getElementById('t-duas').hidden=t!=='duas';
  if(push)try{history.replaceState(null,'',t==='duas'?'#duas':location.pathname+location.search)}catch(e){}}
 document.querySelectorAll('.tabs [data-t]').forEach(function(b){b.onclick=function(){tab(b.dataset.t,1);window.scrollTo(0,0)}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.lg button');if(!b)return;e.stopPropagation();var r=b.closest('.rdr');if(r&&!pref.ms){pref.ms=1;sp()}setLang(b.dataset.l)});setLang(lang);
+document.querySelectorAll('.dch button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.dch button').forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('.dcat').forEach(function(p){p.hidden=p.id!=='dc-'+b.dataset.c});try{b.scrollIntoView({block:'nearest',inline:'center'})}catch(x){}}});
 tab(location.hash==='#duas'?'duas':'juz');addEventListener('hashchange',function(){tab(location.hash==='#duas'?'duas':'juz')});
 
 var SP0=[1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582];
